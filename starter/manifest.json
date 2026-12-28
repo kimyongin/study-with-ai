@@ -1,0 +1,64 @@
+{
+  "version": "1.0.0",
+  "source": "https://github.com/kimyongin/study-with-ai",
+  "files": [
+    {
+      "path": ".agents/skills/daily-report/SKILL.md",
+      "sha256": "1cd81bba7ebc71799303e5173b9108a5fef5127374aeee764ff5e921ba1eb951"
+    },
+    {
+      "path": ".agents/skills/flow-trace/SKILL.md",
+      "sha256": "1afdccf8d812b6e69e0e63e003bd2c1344db3435cbd661bc1bb22f948ceb4d3b"
+    },
+    {
+      "path": ".agents/skills/study-start/SKILL.md",
+      "sha256": "9e041aea4f690cc5f31538c024c4e00a250db48320cefafeb3c1c874fb18f3b2"
+    },
+    {
+      "path": ".claude/skills/daily-report/SKILL.md",
+      "sha256": "1cd81bba7ebc71799303e5173b9108a5fef5127374aeee764ff5e921ba1eb951"
+    },
+    {
+      "path": ".claude/skills/flow-trace/SKILL.md",
+      "sha256": "1afdccf8d812b6e69e0e63e003bd2c1344db3435cbd661bc1bb22f948ceb4d3b"
+    },
+    {
+      "path": ".claude/skills/study-start/SKILL.md",
+      "sha256": "9e041aea4f690cc5f31538c024c4e00a250db48320cefafeb3c1c874fb18f3b2"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "495394c5bfdbd29946f516c8f7fd3327ee9abea4d113c56f30887c77e0f362a1"
+    },
+    {
+      "path": "CLAUDE.md",
+      "sha256": "92f363f5311fb4518004c9f79eb3b5f9897b576595c2baa2d30ca8794df881d2"
+    },
+    {
+      "path": "docs/learning/daily-report-template.html",
+      "sha256": "7f82450202f97951019a436f591118b7ea15363de6b1af2b03399af928588429"
+    },
+    {
+      "path": "docs/learning/daily-report-workflow.md",
+      "sha256": "d43908a8b371f69369f5ec0ded03eacd877527fae24d75a96cda74b540ec95c7"
+    },
+    {
+      "path": "docs/learning/flow-trace-workflow.md",
+      "sha256": "36c9c22f67cfbe30c39222264af89231b3516b0876c557d3394da725db28b8ee"
+    },
+    {
+      "path": "docs/learning/study-start-workflow.md",
+      "sha256": "72ff8cf288edc5bf30ee4ccbdd7129e3bb255e657d14390dfd2fc85afdf92147"
+    },
+    {
+      "path": "site/daily/index.html",
+      "sha256": "cb5df13532ff884243d23018cd1a17aceccb32c3a2114078715983471cff7826"
+    },
+    {
+      "path": "site/daily/report.css",
+      "sha256": "f04ff55da0ea70e2ec67f8831a79d7d906b59b221ab6e3737c9a24c44772279a"
+    }
+  ],
+  "install_root": "todo-web",
+  "notes": "starter 하위의 manifest 파일은 설치 대상이 아닙니다. 기존 파일이 있으면 병합 계획 승인 후 등록하고 리포트 목록을 보존합니다."
+}

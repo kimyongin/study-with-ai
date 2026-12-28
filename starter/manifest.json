@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "source": "https://github.com/kimyongin/study-with-ai",
   "files": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "path": "AGENTS.md",
-      "sha256": "495394c5bfdbd29946f516c8f7fd3327ee9abea4d113c56f30887c77e0f362a1"
+      "sha256": "6f9039a213bedb70d92f71453cdee3ca0738d4cdb97be71ce2dc4eee3ae8a83e"
     },
     {
       "path": "CLAUDE.md",
@@ -45,6 +45,118 @@
     {
       "path": "docs/learning/flow-trace-workflow.md",
       "sha256": "36c9c22f67cfbe30c39222264af89231b3516b0876c557d3394da725db28b8ee"
+    },
+    {
+      "path": "docs/learning/lessons/01-setup-1.md",
+      "sha256": "6d6b7c643860804719189a928f12774dfbb693daba87be6ccea55408a12e4dd0"
+    },
+    {
+      "path": "docs/learning/lessons/02-chapter-13.md",
+      "sha256": "30364af1d025fe3ff6037f777ee25107b08698c00edf6cb9e33ab911a3d571f4"
+    },
+    {
+      "path": "docs/learning/lessons/03-setup-2.md",
+      "sha256": "fbb0956b6e38332b77b221f5896eb80960a6b125d18e2821cd24c2a8f0a0d560"
+    },
+    {
+      "path": "docs/learning/lessons/04-setup-7.md",
+      "sha256": "a526a6ffe69e3eacd99f595dd4153a5b5af99679f2fdc577357b859fd8689695"
+    },
+    {
+      "path": "docs/learning/lessons/05-setup-4.md",
+      "sha256": "fe315962dab2d9430afe4a09768c52a616a717953d1e8c0a95c495ac2d4c85b8"
+    },
+    {
+      "path": "docs/learning/lessons/06-chapter-1.md",
+      "sha256": "f76e78ee767e56a79f3f8ccedbff065c6a80a824f3ef4d0923f8ba301f908344"
+    },
+    {
+      "path": "docs/learning/lessons/07-chapter-2.md",
+      "sha256": "02468763e7cf08072bef2c864e5ec5706d7373425963f00c9a23ddf03dd2c1ba"
+    },
+    {
+      "path": "docs/learning/lessons/08-chapter-3.md",
+      "sha256": "8b3b5f3fa113e617e8029ab49b4a43d4cc4c2242122de9480ec2c0c14af7acf5"
+    },
+    {
+      "path": "docs/learning/lessons/09-chapter-4.md",
+      "sha256": "6ade1f604f8bfa5ca0cdb4e46c527c9190c23ff152d9dcf3e1bb8ec0781d6f1e"
+    },
+    {
+      "path": "docs/learning/lessons/10-chapter-5.md",
+      "sha256": "9d097bd9f50566227c92a7dddd657bc705e08fbb60636ea00bed5fc053d3c5ef"
+    },
+    {
+      "path": "docs/learning/lessons/11-chapter-6.md",
+      "sha256": "7f4f569614851ac31414941a55e522899f3216f6ae3c3a27a503305d752ea2a0"
+    },
+    {
+      "path": "docs/learning/lessons/12-setup-5.md",
+      "sha256": "5f0e004389cfc0dca8728f9dc8ca2d50a29f33077bebd4a81819976b63659f09"
+    },
+    {
+      "path": "docs/learning/lessons/13-setup-3.md",
+      "sha256": "63eecb9f7b01b4be637b69364bb843a6702fa1ab9955fc80c22a15cddf903979"
+    },
+    {
+      "path": "docs/learning/lessons/14-chapter-7.md",
+      "sha256": "4811fbd0b65b07d188aebfcaabccd82805034c11a1bcc07565281cbc85d5b020"
+    },
+    {
+      "path": "docs/learning/lessons/15-chapter-8.md",
+      "sha256": "fc4b48b4f7a293161de4d4b280079cc16b039a348e5d5330822c6c2e88dcb543"
+    },
+    {
+      "path": "docs/learning/lessons/16-chapter-14.md",
+      "sha256": "d920d57ff014cd8e9381a549bc121ea1f8de3ef08c16c3c05f21df9ae29526c6"
+    },
+    {
+      "path": "docs/learning/lessons/17-chapter-9.md",
+      "sha256": "4a2a5130b83af011ac336eb8b9f4729185f1af086f1b7082bc98aee106dcb977"
+    },
+    {
+      "path": "docs/learning/lessons/18-chapter-10.md",
+      "sha256": "09f8e793e44ca00d12366daab7aed4942c8561d9a372f959fbaec4bd340d4b05"
+    },
+    {
+      "path": "docs/learning/lessons/19-chapter-12.md",
+      "sha256": "ca66e42d4db0fe06abc2b3808f8132e1f1767a55f2cb50ba9829c6f276aaeb09"
+    },
+    {
+      "path": "docs/learning/lessons/20-chapter-15.md",
+      "sha256": "0f65e7316132369456ca327c321248981eae6cf4bd77f6c4c4a981fea5110835"
+    },
+    {
+      "path": "docs/learning/lessons/21-setup-6.md",
+      "sha256": "54d33fcf583ed5ab50d16bd76921258a473bfa0f835a168b1c1b49f9fa8df67b"
+    },
+    {
+      "path": "docs/learning/lessons/22-chapter-11.md",
+      "sha256": "e69cf6161671f3a9fb29d9e5ed6a08318bdc7b46fa73988b385fc9bcd18ce24c"
+    },
+    {
+      "path": "docs/learning/lessons/23-chapter-16.md",
+      "sha256": "7339075f5aaad0fb2f6f0d17d9d62b19bc1b5692e1a95122d3c110865ad20eff"
+    },
+    {
+      "path": "docs/learning/lessons/24-chapter-17.md",
+      "sha256": "7e3a6398ec4a328acc50d350958b769ceae958d4c08fd992da8a3147f982f364"
+    },
+    {
+      "path": "docs/learning/lessons/25-chapter-18.md",
+      "sha256": "13830973e9bbe8de927c32abc0de81f3f8d1d8285c86b6b6acb28e030fc5d3ea"
+    },
+    {
+      "path": "docs/learning/lessons/26-chapter-19.md",
+      "sha256": "46106b1f0ceec9f86b88657f45bbe85d6cb5397ceebbda7dd26956023c8cb8f9"
+    },
+    {
+      "path": "docs/learning/lessons/27-chapter-20.md",
+      "sha256": "f5a22dbe403ba03601227473f508d0c98a5dbb4a6bfdf47e76e684dbc1ed09c6"
+    },
+    {
+      "path": "docs/learning/lessons/README.md",
+      "sha256": "f18003fb4e17d6bec5f473009b34df4a9751b7d37549c88b391dfdc0f5af2eec"
     },
     {
       "path": "docs/learning/study-start-workflow.md",

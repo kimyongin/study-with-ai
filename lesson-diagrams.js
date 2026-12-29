@@ -131,20 +131,20 @@ const lessonDiagrams = {
     `sequenceDiagram
     autonumber
     actor U as 사용자
-    participant B as 컴퓨터
-    participant P as GitHub Pages
+    participant B as 컴퓨터 브라우저
+    participant G as Google
     participant D as Supabase
-    participant M as 휴대폰
-    U->>B: 공개 앱 주소 열기
-    B->>P: 앱 파일 요청
-    P-->>B: 앱 화면에 쓰는 파일
-    U->>B: 로그인하고 운동하기 추가
+    participant M as 휴대폰 브라우저
+    U->>B: 공개 주소에서 Google 로그인 시작
+    B->>G: Google 로그인 화면 열기
+    U->>G: Google 계정 확인
+    G-->>D: 로그인 결과 전달 (브라우저 경유)
+    D-->>B: 공개 앱으로 돌아가기
+    B-->>U: 로그인한 계정 표시
+    U->>B: 운동하기 추가
     B->>D: 내 목록에 운동하기 저장 요청
     D-->>B: 저장 결과
-    U->>M: 공개 주소 열기
-    M->>P: 앱 파일 요청
-    P-->>M: 같은 앱 파일
-    U->>M: 같은 계정으로 로그인
+    U->>M: 공개 주소에서 같은 계정으로 로그인
     M->>D: 내 목록 요청
     D-->>M: 저장한 운동하기
     M-->>U: 운동하기 표시`,
@@ -244,7 +244,9 @@ SQL 예시는 tasks 테이블에 1번 “책 읽기”가 들어 있고 2번은 
 
     DELETE FROM tasks
     WHERE id = 2;`,
-  'setup-3': `HTML에 제목과 버튼을 놓고 CSS로 모양을 정합니다. JavaScript가 붙으면 “운동하기”를 입력해 추가한 뒤 완료하거나 삭제할 수 있습니다.`,
+  'setup-3': `#### 화면을 바꾼 뒤 같은 동작 확인하기
+
+디자인을 바꾸기 전에는 기본 목록으로, 바꾼 뒤에는 체크 표시가 있는 목록으로 보입니다. 두 화면 모두 완료 버튼을 누른 “운동하기”가 목록에 남고 완료 표시가 보입니다.`,
   'chapter-13': `내 컴퓨터의 로컬 저장소에 Hello World, 공통 지침, 두 스킬의 변경을 커밋합니다. 푸시하면 그 기록이 GitHub의 원격 저장소로 전달되고, GitHub 웹에서 파일과 기록을 확인할 수 있습니다.`,
   'chapter-5': `#### Hello World를 공개하는 흐름
 

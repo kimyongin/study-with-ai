@@ -209,11 +209,11 @@ body:has(.diagram-viewer[open]) { overflow: hidden; }
 
 
 
-.lesson-goals {
-  margin: 0 0 18px;
-  font-size: 15px;
+.lesson-goals, .lesson-requests {
+  font-size: 14px;
   line-height: 1.7;
 }
+.lesson-goals { margin: 0 0 18px; }
 .lesson-goals strong { color: #225e4e; }
 .lesson-goals ul { margin: 4px 0 0; padding-inline-start: 20px; }
 .lesson-requests {
@@ -232,13 +232,11 @@ body:has(.diagram-viewer[open]) { overflow: hidden; }
 }
 .lesson-request.numbered { grid-template-columns: 24px minmax(0, 1fr) auto; }
 .lesson-request:last-child { border-bottom: 0; padding-bottom: 0; }
-.lesson-request .message-text { overflow-wrap: anywhere; }
+.lesson-request .message-text { font-size: inherit; line-height: inherit; overflow-wrap: anywhere; }
 .lesson-request .lesson-request-note { grid-column: 2 / -1; margin: 0; }
 .practice-number {
   color: #295c4d;
-  font-size: 14px;
   font-weight: 750;
-  line-height: 1.95;
   font-variant-numeric: tabular-nums;
 }
 @media (max-width: 540px) {

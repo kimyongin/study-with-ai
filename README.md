@@ -6,6 +6,7 @@
 
 - [가이드 홈](https://kimyongin.github.io/study-with-ai/)
 - [AI와 함께 웹 서비스 만들기](https://kimyongin.github.io/study-with-ai/guides/web-development/)
+- [새 가이드 추가 구조](guides/README.md)
 - [실습 프로젝트 지침 및 스킬 예시](starter/)
 
 학습자는 브라우저에서 이 가이드를 읽습니다. 실습 프로젝트는 별도의 `todo-web` 폴더입니다. 각 장의 프롬프트를 복사해 그 폴더에서 열린 에이전트에게 전달하세요.

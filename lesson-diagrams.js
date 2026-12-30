@@ -6,16 +6,16 @@ const lessonDiagrams = {
     actor D as 개발자
     participant B as 브라우저
     participant S as 로컬 웹 서버
-    D->>S: Python 웹 서버 켜기
+    D->>S: 웹 서버 켜기
     D->>B: Hello World 주소 열기
     B->>S: 페이지 요청
-    S-->>B: 200과 Hello World 파일
+    S-->>B: Hello World 파일
     D->>B: 없는 파일 주소 열기
     B->>S: 없는 파일 요청
-    S-->>B: 404 안내
+    S-->>B: 파일이 없다는 답
     D->>S: 웹 서버 끄기
     D->>B: Hello World 주소 다시 열기
-    B--xS: 응답할 서버가 없음`,
+    B--xS: 연결할 수 없음`,
   ],
   'chapter-5': [
     `sequenceDiagram
@@ -72,31 +72,34 @@ const lessonDiagrams = {
     actor U as 사용자
     participant B as 브라우저
     participant S as Supabase
-    U->>B: 운동하기 추가 후 완료
-    B->>S: 할 일과 완료 상태 저장 요청
+    U->>B: 운동하기 추가
+    B->>S: 새 할 일 저장
+    U->>B: 운동하기 완료
+    B->>S: 완료 상태 저장
     U->>B: 앱 다시 열기
     B->>S: 할 일 목록 요청
-    S-->>B: 저장한 운동하기와 완료 상태
+    S-->>B: 운동하기와 완료 상태
     B-->>U: 운동하기와 완료 표시
     U->>B: 운동하기 삭제
-    B->>S: 해당 할 일 삭제 요청`,
+    B->>S: 해당 할 일 삭제 요청
+    S-->>B: 삭제 결과
+    B-->>U: 목록에서 운동하기가 사라짐`,
   ],
-  'chapter-18': [
+  'google-login-setup': [
     `sequenceDiagram
     autonumber
     actor U as 사용자
     participant B as 브라우저
     participant S as Supabase Auth
     participant G as Google
-    U->>B: Google로 로그인 클릭
-    B->>S: Google 로그인 시작 요청
-    S-->>B: Google로 이동할 주소
+    U->>B: Google로 로그인 누르기
+    B->>S: 로그인 시작 요청
+    S-->>B: Google 로그인 주소
     B->>G: Google 로그인 화면 열기
-    U->>G: 본인 확인 및 동의
-    G-->>S: OAuth 확인 결과 (브라우저 경유)
-    S-->>B: 등록한 앱 주소로 돌아가기
-    B->>S: 앱 세션 확인
-    B-->>U: 로그인한 화면 표시`,
+    U->>G: 내 계정으로 로그인
+    G-->>S: 로그인 결과 전달
+    S-->>B: 내 앱으로 돌아가기
+    B-->>U: 로그인한 계정 표시`,
     `sequenceDiagram
     autonumber
     actor U as 사용자
@@ -107,57 +110,31 @@ const lessonDiagrams = {
     S-->>B: 로그아웃 결과
     B-->>U: 로그인 표시를 없앤 화면`,
   ],
-  'chapter-19': [
-    `sequenceDiagram
-    autonumber
-    actor U as 민지
-    participant B as 브라우저
-    participant A as Supabase API
-    participant D as 데이터베이스
-    U->>B: 내 운동하기에 완료 표시
-    B->>A: 내 항목 수정 요청
-    A->>D: 민지로 확인된 요청
-    Note over D: RLS로 요청한 사람과 항목 주인 비교
-    D-->>A: 민지 소유 항목 · 수정됨
-    A-->>B: 저장 결과
-    B-->>U: 완료 표시
-    U->>B: 준호 항목 수정 시도
-    B->>A: 준호 항목 수정 요청
-    A->>D: 이번에도 민지로 확인된 요청
-    D-->>A: 준호 소유 항목 · 수정되지 않음
-    A-->>B: 항목이 바뀌지 않았다는 결과`,
-  ],
   'chapter-20': [
     `sequenceDiagram
     autonumber
     actor U as 사용자
     participant B as 컴퓨터 브라우저
-    participant G as Google
-    participant D as Supabase
+    participant S as Supabase
     participant M as 휴대폰 브라우저
-    U->>B: 공개 주소에서 Google 로그인 시작
-    B->>G: Google 로그인 화면 열기
-    U->>G: Google 계정 확인
-    G-->>D: 로그인 결과 전달 (브라우저 경유)
-    D-->>B: 공개 앱으로 돌아가기
-    B-->>U: 로그인한 계정 표시
+    U->>B: 공개 앱에서 Google로 로그인
+    B-->>U: 공개 앱으로 돌아와 내 계정 표시
     U->>B: 운동하기 추가
-    B->>D: 내 목록에 운동하기 저장 요청
-    D-->>B: 저장 결과
-    U->>M: 공개 주소에서 같은 계정으로 로그인
-    M->>D: 내 목록 요청
-    D-->>M: 저장한 운동하기
+    B->>S: 내 목록에 운동하기 저장
+    U->>M: 같은 계정으로 공개 앱에 로그인
+    M->>S: 내 목록 요청
+    S-->>M: 저장한 운동하기
     M-->>U: 운동하기 표시`,
   ],
 };
 
 // Text alternatives describe the actual comparison panels and data tables.
 const lessonFigureAlternatives = {
-  'chapter-19': `#### 내 할 일 테이블에서 해보는 CRUD
+  'chapter-19': `#### 내 할 일 하나를 바꾸면 테이블이 어떻게 달라질까?
 
 민지 u1 · 준호 u2 (설명용 ID)
 
-**Create · 추가**
+**추가**
 
 | ID | 제목 | 완료 | **사용자 ID** |
 | --- | --- | --- | --- |
@@ -170,7 +147,7 @@ const lessonFigureAlternatives = {
     INSERT INTO tasks (id, title, done, user_id)
     VALUES (3, '운동하기', FALSE, 'u1');
 
-**Read · 조회**
+**조회**
 
 | ID | 제목 | 완료 | **사용자 ID** |
 | --- | --- | --- | --- |
@@ -183,7 +160,7 @@ const lessonFigureAlternatives = {
     FROM tasks
     WHERE user_id = 'u1';
 
-**Update · 완료 처리**
+**완료 표시**
 
 | ID | 제목 | 완료 | **사용자 ID** |
 | --- | --- | --- | --- |
@@ -198,7 +175,7 @@ const lessonFigureAlternatives = {
     WHERE id = 3
       AND user_id = 'u1';
 
-**Delete · 삭제**
+**삭제**
 
 | ID | 제목 | 완료 | **사용자 ID** |
 | --- | --- | --- | --- |
@@ -212,7 +189,7 @@ const lessonFigureAlternatives = {
       AND user_id = 'u1';
 
 강조한 부분은 11장에 없던 사용자 ID 칸과 값, 사용자 ID를 비교하는 조건입니다. 실제 앱에서는 로그인한 사람의 ID를 사용합니다.`,
-  'chapter-11': `#### 할 일 테이블에서 해보는 CRUD
+  'chapter-11': `#### 할 일 하나를 바꾸면 테이블이 어떻게 달라질까?
 
 | 작업 | 1번 책 읽기 | 2번 운동하기 |
 | --- | --- | --- |
@@ -270,5 +247,5 @@ SQL 예시는 tasks 테이블에 1번 “책 읽기”가 들어 있고 2번은 
 학습자가 실습에 필요한 지침을 전달합니다. 에이전트는 그 내용을 바탕으로 실습 폴더에 공통 지침과 두 스킬을 만듭니다. 실습이 끝나면 학습 로그를 남기고, 요청을 받으면 작업 흐름을 설명합니다.`,
   'chapter-15': `#### 실습에 쓸 Supabase 프로젝트 고르기
 
-에이전트가 Supabase CLI로 프로젝트 목록을 확인합니다. 그중 실습용 프로젝트를 골라 접근할 수 있는지 확인합니다. 이 프로젝트의 데이터베이스를 할 일 실습에 사용합니다.`,
+에이전트는 Supabase에서 실습용 프로젝트를 찾고 접속할 수 있는지 확인합니다. 학습자는 두 기기에서 같은 실습 주소를 열어 앱 화면이 보이는지 확인합니다.`,
 };

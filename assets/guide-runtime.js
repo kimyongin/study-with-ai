@@ -1,3 +1,5 @@
+const $ = selector => document.querySelector(selector);
+
 function parseGuideFrontMatter(source) {
   const match = source.match(/^---\s*\n([\s\S]*?)\n---\s*\n?/);
   if (!match) return {metadata: {}, body: source};

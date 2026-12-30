@@ -4,7 +4,8 @@
 
 내 컴퓨터에서 폴더를 만들고 파일을 열며, 브라우저에 주소를 입력할 수 있으면 시작할 수 있어요. 터미널에서 웹 서버 실행하기, GitHub에 배포하기, 데이터베이스와 로그인 연결하기는 필요한 장에서 처음부터 다룹니다.
 
-- [가이드 웹페이지](https://kimyongin.github.io/study-with-ai/)
+- [가이드 홈](https://kimyongin.github.io/study-with-ai/)
+- [AI와 함께 웹 서비스 만들기](https://kimyongin.github.io/study-with-ai/guides/web-development/)
 - [실습 프로젝트 지침 및 스킬 예시](starter/)
 
 학습자는 브라우저에서 이 가이드를 읽습니다. 실습 프로젝트는 별도의 `todo-web` 폴더입니다. 각 장의 프롬프트를 복사해 그 폴더에서 열린 에이전트에게 전달하세요.

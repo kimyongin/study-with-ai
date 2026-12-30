@@ -557,7 +557,7 @@ async function copy(text) {
 $('#main').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if (b.hasAttribute('data-copy-message')) {
   copy(b.dataset.copyMessage);
 } else if(b.id==='prev')go(current-1);else if(b.id==='next'&&current<chapters.length-1)go(current+1)});
-window.addEventListener('hashchange',render);document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!desktopViewport.matches&&mobileOpen){closeMenu();$('#menu').focus()}});nav();$('#chapterSearch').addEventListener('input',searchChapters);render();
+window.addEventListener('hashchange',render);document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!desktopViewport.matches&&mobileOpen){closeMenu();$('#menu').focus()}});$('#chapterSearch').addEventListener('input',searchChapters);render();
 })().catch(error => {
   const main = document.querySelector('#main');
   if (main) main.innerHTML = '<section class="section"><h1>가이드를 불러오지 못했습니다</h1><p>페이지를 웹 서버에서 열고 다시 시도해 주세요.</p></section>';

@@ -1,120 +1,106 @@
+const {parseGuideFrontMatter, parseGuideOutline, parseChapter, markdownParagraphs,
+  markdownBullets, markdownFences} = GuideMarkdown;
+
 const $ = selector => document.querySelector(selector);
+const esc = value => String(value).replace(/[&<>"']/g, character => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[character]));
 
-function parseGuideFrontMatter(source) {
-  const match = source.match(/^---\s*\n([\s\S]*?)\n---\s*\n?/);
-  if (!match) return {metadata: {}, body: source};
-  const metadata = {};
-  let activeMap = '';
-  for (const line of match[1].split('\n')) {
-    const mapItem = line.match(/^\s{2,}([^:\s]+):\s*(.*?)\s*$/);
-    if (mapItem && activeMap) {
-      metadata[activeMap][mapItem[1]] = mapItem[2];
-      continue;
-    }
-    const item = line.match(/^([\w-]+):\s*(.*?)\s*$/);
-    if (!item) continue;
-    const [, rawKey, rawValue] = item;
-    const key = rawKey.replace(/-([a-z])/g, (_, letter) => letter.toUpperCase());
-    if (!rawValue) {
-      metadata[key] = {};
-      activeMap = key;
-    } else {
-      activeMap = '';
-      try { metadata[key] = JSON.parse(rawValue); }
-      catch { metadata[key] = rawValue; }
-    }
-  }
-  return {metadata, body: source.slice(match[0].length)};
+function introInline(source) {
+  return esc(source)
+    .replace(/`([^`]+)`/g, '<code>$1</code>')
+    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/\[([^\]]+)\]\((#[\w-]+)\)/g, '<a href="$2">$1</a>');
 }
 
-function splitMarkdownHeadings(source, level) {
-  const heading = new RegExp('^' + '#'.repeat(level) + ' (.+?)\\s*#*\\s*$');
+function renderIntroMarkdown(source) {
+  const lines = source.split('\n');
   const sections = [];
-  let current = null;
+  let section = null;
+  let paragraph = [];
+  let list = [];
   let fence = '';
-  const preamble = [];
-  for (const line of source.split('\n')) {
-    const fenceMatch = line.match(/^\s*(`{3,}|~{3,})/);
-    if (fenceMatch) {
-      if (!fence) fence = fenceMatch[1][0];
-      else if (fence === fenceMatch[1][0]) fence = '';
-      (current ? current.lines : preamble).push(line);
+  let raw = [];
+  let lead = '';
+  const closeSection = () => {
+    if (section) {
+      flushParagraph(); flushList();
+      sections.push(section.html+'</section>');
+      section = null;
+    }
+  };
+  const flushParagraph = () => {
+    if (!paragraph.length) return;
+    const text = introInline(paragraph.join(' ').trim());
+    if (!lead && !section) lead = text;
+    else (section || (section = {html:'<section class="section">'})).html += '<p class="concept">'+text+'</p>';
+    paragraph = [];
+  };
+  const flushList = () => {
+    if (!list.length) return;
+    if (!section) section = {html:'<section class="section">'};
+    section.html += '<ol class="intro-roadmap">'+list.map(item=>'<li>'+introInline(item)+'</li>').join('')+'</ol>';
+    list = [];
+  };
+  for (let i=0;i<lines.length;i++) {
+    const line=lines[i];
+    const marker=line.match(/^\s*(`{3,})([\w-]+)?\s*$/);
+    if (marker) {
+      flushParagraph(); flushList();
+      if (!fence) { fence=marker[1]; raw=[]; }
+      else if (!marker[2] && marker[1].length>=fence.length) {
+        if (!section) section={html:'<section class="section">'};
+        section.html += raw.join('\n');
+        fence=''; raw=[];
+      } else raw.push(line);
       continue;
     }
-    const match = !fence && line.match(heading);
-    if (match) {
-      current = {title: match[1].trim(), lines: []};
-      sections.push(current);
-    } else {
-      (current ? current.lines : preamble).push(line);
+    if (fence) { raw.push(line); continue; }
+    const heading=line.match(/^###\s+(.+?)\s*#*$/);
+    if (heading) {
+      flushParagraph(); flushList(); closeSection();
+      section={html:'<section class="section"><h2>'+introInline(heading[1])+'</h2>'};
+      continue;
     }
+    const item=line.match(/^\s*\d+\.\s+(.+)$/);
+    if (item) { flushParagraph(); list.push(item[1]); continue; }
+    if (!line.trim()) { flushParagraph(); flushList(); continue; }
+    paragraph.push(line.trim());
   }
-  return {preamble: preamble.join('\n').trim(), sections: sections.map(section => ({title: section.title, body: section.lines.join('\n').trim()}))};
+  flushParagraph(); flushList(); closeSection();
+  return {lead, body:sections.join('')};
 }
 
-function markdownFences(source, language) {
-  const output = [];
-  const lines = source.split('\n');
-  for (let i = 0; i < lines.length; i++) {
-    const start = lines[i].match(/^\s*`{3,}\s*([\w-]+)\s*$/);
-    if (!start || start[1] !== language) continue;
-    const body = [];
-    for (i++; i < lines.length && !/^\s*`{3,}\s*$/.test(lines[i]); i++) body.push(lines[i]);
-    output.push(body.join('\n').trim());
-  }
-  return output;
+function renderLearningGuide() {
+  const prompts = [
+    ['궁금한 점', '이번 장에서 배운 내용을 쉬운 말로 설명해줘.'],
+    ['해보고 싶은 일', '이번 장의 실습을 도와줘. 필요한 파일 위치와 확인 방법도 알려줘.'],
+    ['설명이 어려울 때', '방금 나온 내용을 실습에서 본 예를 들어 다시 설명해줘.'],
+    ['결과가 예상과 다를 때', '결과가 예상과 달라. 어디부터 확인하면 좋을지 설명해줘.'],
+  ];
+  return '<section class="section learning-guide"><h2>가이드를 따라 학습하는 방법</h2>'+
+    '<ol class="learning-steps"><li><strong>1. 실습하기</strong><span>목표를 확인하고, 프롬프트를 하나씩 보내며 결과를 살펴봅니다.</span></li>'+
+    '<li><strong>2. 이해하기</strong><span>실습에서 본 결과를 바탕으로 궁금한 점을 묻고, 배운 내용을 정리합니다.</span></li></ol>'+
+    '<h3>AI에게 부탁하는 방법</h3><p class="concept">무엇을 알고 싶은지 또는 무엇을 해보고 싶은지 평소 말하듯 적어 보세요. 지금 상황과 기대하는 결과를 덧붙이면 더 알맞은 답을 받을 수 있습니다.</p>'+
+    prompts.map(([label, text])=>'<div class="lesson-message"><div class="message-bubble"><p class="message-text">'+esc(text)+'</p>'+
+      '<button type="button" class="message-copy" data-copy-message="'+esc(text)+'" aria-label="'+esc(label+' 복사')+'" title="복사"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg></button></div></div>').join('')+'</section>';
 }
 
-function markdownParagraphs(source) {
-  return source.replace(/```[\s\S]*?```/g, '').split(/\n\s*\n/).map(part => part.trim()).filter(Boolean)
-    .filter(part => !/^```/.test(part) && !/^#{1,6} /.test(part))
-    .map(part => part.split('\n').map(line => line.trim()).join(' '));
+function mermaidMetadata(source) {
+  const title = source.match(/^%%\s*title:\s*(.+)$/m)?.[1]?.trim() || '다이어그램';
+  const description = source.match(/^%%\s*description:\s*(.+)$/m)?.[1]?.trim() || '';
+  const diagram = source.replace(/^%%\s*(?:title|description):.*\n?/gm, '').trim();
+  return {title, description, diagram};
 }
 
-function markdownBullets(source) {
-  const items = [];
-  for (const line of source.split('\n')) {
-    const item = line.match(/^\s*[-*+]\s+(.+?)\s*$/);
-    if (item) items.push(item[1]);
-    else if (items.length && /^\s{2,}\S/.test(line)) items[items.length - 1] += ' ' + line.trim();
-  }
-  return items;
-}
-
-function markdownPromptItems(source) {
-  const items = [];
-  const lines = source.split('\n');
-  for (let i = 0; i < lines.length; i++) {
-    const item = lines[i].match(/^\s*\d+\.\s+(.+?)\s*$/);
-    if (!item) continue;
-    let prompt = item[1];
-    let purpose = '';
-    while (i + 1 < lines.length && /^\s{3,}\S/.test(lines[i + 1]) && !/^\s{3,}\(/.test(lines[i + 1])) prompt += ' ' + lines[++i].trim();
-    while (i + 1 < lines.length && !lines[i + 1].trim()) i++;
-    const purposeLine = lines[i + 1]?.match(/^\s{3,}\((.*)\)\s*$/);
-    if (purposeLine) {
-      purpose = purposeLine[1];
-      i++;
-      while (i + 1 < lines.length && /^\s{4,}\S/.test(lines[i + 1])) purpose += ' ' + lines[++i].trim();
-    }
-    items.push({prompt, purpose});
-  }
-  return items;
+function visualPlaceholder(type, index, title, description) {
+  return '<figure class="guide-figure '+type+'-figure" data-'+type+'-index="'+index+'">'+
+    '<h3>'+esc(title)+'</h3><div class="visual-output"></div>'+
+    (description ? '<figcaption>'+esc(description)+'</figcaption>' : '')+'</figure>';
 }
 
 function parseChapterMarkdown(source, group, conceptFigure, lessonDiagrams) {
-  const {metadata, body} = parseGuideFrontMatter(source);
-  const top = splitMarkdownHeadings(body, 2);
-  const title = top.preamble.split('\n').map(line => line.match(/^# (.+)$/)?.[1]).find(Boolean) || metadata.title || '';
-  const sections = Object.fromEntries(top.sections.map(section => [section.title, section.body]));
-  const concept = splitMarkdownHeadings(sections['개념'] || '', 3);
-  const conceptDetails = Object.fromEntries(concept.sections.map(section => [section.title, section.body]));
-  const practice = splitMarkdownHeadings(sections['실습하기'] || '', 3);
-  const practiceDetails = Object.fromEntries(practice.sections.map(section => [section.title, section.body]));
-  const understanding = splitMarkdownHeadings(sections['이해하기'] || '', 3);
-  const understandingDetails = Object.fromEntries(understanding.sections.map(section => [section.title, section.body]));
-  const practiceItems = markdownPromptItems(practiceDetails['프롬프트'] || '');
-  const understandingItems = markdownPromptItems(understandingDetails['프롬프트'] || '');
+  const {metadata, title, sections, concept, conceptDetails, practiceDetails,
+    understandingDetails, practiceItems, understandingItems, cards, errors} = parseChapter(source);
+  if (errors.length) throw new Error(errors.join('; '));
   const chapter = {
     group,
     anchor: metadata.anchor,
@@ -133,50 +119,43 @@ function parseChapterMarkdown(source, group, conceptFigure, lessonDiagrams) {
     prompts: understandingItems.map(item => ['', item.prompt]),
     understandingPurposes: understandingItems.map(item => item.purpose),
     instructionCards: [],
-    instructionStep: 0,
+    instructionPrompt: Number(metadata.instructionPrompt),
   };
-  const cards = splitMarkdownHeadings(practiceDetails['지침 카드'] || '', 4);
   chapter.instructionCards = cards.sections.map(section => ({title: section.title, paragraphs: markdownParagraphs(section.body)}));
   const sources = markdownBullets(conceptDetails['참고 자료'] || '');
   chapter.sources = sources.map(source => {
     const match = source.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
     return match ? [match[1], match[2]] : [source, ''];
   });
-  conceptFigure.push(markdownFences(sections['개념'] || '', 'html-figure').join('\n'));
-  lessonDiagrams[chapter.anchor] = markdownFences(sections['개념'] || '', 'mermaid');
+  const conceptBody = sections['개념'] || '';
+  const mermaidSources = markdownFences(conceptBody, 'mermaid');
+  const svgSources = markdownFences(conceptBody, 'svg');
+  const visualMarkup = mermaidSources.map((source, index) => {
+    const {title, description} = mermaidMetadata(source);
+    return visualPlaceholder('mermaid', index, title, description);
+  }).join('');
+  const svgMarkup = svgSources.map((source, index) => {
+    const template = document.createElement('template');
+    template.innerHTML = source.trim();
+    const svg = template.content.querySelector('svg');
+    const title = svg?.querySelector('title')?.textContent.trim() || 'SVG 그림';
+    const description = svg?.querySelector('desc')?.textContent.trim() || '';
+    return visualPlaceholder('svg', index, title, description);
+  }).join('');
+  conceptFigure.push(visualMarkup + svgMarkup + markdownFences(conceptBody, 'html-figure').join('\n'));
+  lessonDiagrams[chapter.anchor] = mermaidSources;
+  chapter.lessonSvgs = svgSources;
   return chapter;
 }
 
 async function loadGuideMarkdown(url) {
-  const response = await fetch(url);
+  const response = await fetch(url, {cache: "no-cache"});
   if (!response.ok) throw new Error(`Guide data request failed (${response.status}).`);
   const {metadata, body} = parseGuideFrontMatter(await response.text());
-  const lines = body.split('\n');
-  const groups = [];
-  const chapterFiles = [];
-  let inToc = false;
-  let group = -1;
-  let intro = '';
-  for (let i = 0; i < lines.length; i++) {
-    const line = lines[i];
-    if (/^# 목차\s*$/.test(line)) { inToc = true; continue; }
-    if (/^## 시작 화면\s*$/.test(line)) {
-      inToc = false;
-      intro = lines.slice(i + 1).join('\n').trim();
-      break;
-    }
-    if (inToc && /^## /.test(line)) {
-      groups.push(line.slice(3).trim());
-      group++;
-      continue;
-    }
-    if (inToc) {
-      const link = line.match(/^\s*-\s+\[[^\]]+\]\(([^)]+\.md)\)\s*$/);
-      if (link) chapterFiles.push({path: link[1], group});
-    }
-  }
+  const {groups, chapterFiles, intro, errors} = parseGuideOutline(body);
+  if (errors.length) throw new Error(errors.join("; "));
   const parsed = await Promise.all(chapterFiles.map(async entry => {
-    const chapterResponse = await fetch(new URL(entry.path, url));
+    const chapterResponse = await fetch(new URL(entry.path, url), {cache: "no-cache"});
     if (!chapterResponse.ok) throw new Error(`Chapter data request failed (${entry.path}).`);
     const figures = [];
     const diagrams = {};
@@ -186,7 +165,12 @@ async function loadGuideMarkdown(url) {
   const chapters = parsed.map(item => item.chapter);
   const conceptFigures = parsed.map(item => item.figure);
   const lessonDiagrams = {};
-  for (const item of parsed) Object.assign(lessonDiagrams, item.diagrams);
+  const lessonSvgs = {};
+  for (const item of parsed) {
+    Object.assign(lessonDiagrams, item.diagrams);
+    lessonSvgs[item.chapter.anchor] = item.chapter.lessonSvgs || [];
+    delete item.chapter.lessonSvgs;
+  }
   return {
     ...metadata,
     guideTitle: metadata.guideTitle || metadata.title,
@@ -194,30 +178,42 @@ async function loadGuideMarkdown(url) {
     chapters,
     conceptFigures,
     lessonDiagrams,
-    introHtml: markdownFences(intro, 'html-figure')[0] || '',
-    movedChapters: metadata.redirects || {},
+    lessonSvgs,
+    ...(() => { const renderedIntro = renderIntroMarkdown(intro); return {introLead: renderedIntro.lead, introHtml: renderedIntro.body}; })(),
   };
+}
+
+function loadGuideStylesheet(guide, guideUrl) {
+  if (!guide.stylesheet) return Promise.resolve();
+  return new Promise((resolve, reject) => {
+    const link = document.createElement('link');
+    link.rel = 'stylesheet';
+    link.href = new URL(guide.stylesheet, guideUrl).href;
+    link.dataset.guideStylesheet = guide.id || 'guide';
+    link.onload = resolve;
+    link.onerror = () => reject(new Error(`Guide stylesheet request failed (${guide.stylesheet}).`));
+    document.head.append(link);
+  });
 }
 
 const script = document.currentScript;
 (async function loadGuide() {
-  const guideUrl = script?.dataset.guide;
-  if (!guideUrl) throw new Error('Guide data path is missing.');
+  const guideIdParam = new URLSearchParams(location.search).get('guide') || '';
+  if (!script?.hasAttribute('data-guide-entry') || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(guideIdParam)) {
+    throw new Error('Guide ID is missing or invalid.');
+  }
+  const guideUrl = guideIdParam + '/guide.md';
   const guide = await loadGuideMarkdown(new URL(guideUrl, document.baseURI));
+  await loadGuideStylesheet(guide, new URL(guideUrl, document.baseURI));
   mountGuideShell(guide);
   const groups = guide.groups || [];
   const chapters = guide.chapters || [];
   const conceptFigures = guide.conceptFigures || [];
   const lessonDiagrams = guide.lessonDiagrams || {};
-  const lessonFigureAlternatives = guide.lessonFigureAlternatives || {};
+  const lessonSvgs = guide.lessonSvgs || {};
   const guideId = guide.id || 'guide';
+  let current = -1;
   document.title = `${guide.title || guide.guideTitle} — ${guide.siteTitle || 'AI와 함께 배우는 가이드'}`;
-  const brandTitle = document.querySelector('#guideBrandTitle');
-  const brandSubtitle = document.querySelector('#guideBrandSubtitle');
-  const guideFooter = document.querySelector('#guideFooter');
-  if (brandTitle) brandTitle.textContent = guide.sidebarTitle || guide.guideTitle || guide.title || '';
-  if (brandSubtitle) brandSubtitle.textContent = guide.sidebarSubtitle || '';
-  if (guideFooter) guideFooter.textContent = guide.sidebarFooter || '';
   const guideDescription = document.querySelector('meta[name=description]');
   if (guideDescription && guide.description) guideDescription.content = guide.description;
 
@@ -226,10 +222,13 @@ const script = document.currentScript;
     if (!root) throw new Error('Guide root element is missing.');
     root.innerHTML = `<div class="shell">
       <aside class="sidebar" id="sidebar">
+        <div class="sidebar-top">
+        <a class="guide-home-link" href="../"><span aria-hidden="true">←</span> 가이드 모음</a>
         <button id="sidebarDismiss" class="lnb-button sidebar-dismiss" type="button" aria-label="학습 목차 닫기" title="목차 접기" aria-expanded="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16"/><path class="icon-expand" d="m12.5 9 3 3-3 3"/><path class="icon-collapse" d="m16 9-3 3 3 3"/></svg>
         </button>
-        <div class="brand"><span class="brandmark" aria-hidden="true">&lt;/&gt;</span><span><span id="guideBrandTitle"></span><br><small id="guideBrandSubtitle"></small></span></div>
+        </div>
+        <div class="brand"><span class="brandmark" aria-hidden="true">&lt;/&gt;</span><span><span id="guideBrandTitle"></span><small id="guideBrandSubtitle"></small></span></div>
         <div class="chapter-search"><label for="chapterSearch">장 내용 검색</label><input id="chapterSearch" type="search" placeholder="단어를 입력하세요" autocomplete="off"><p id="searchStatus" aria-live="polite"></p></div>
         <nav class="nav" id="nav" aria-label="학습 목차"></nav>
         <div class="sidebarfoot" id="guideFooter"></div>
@@ -252,21 +251,22 @@ const script = document.currentScript;
 function searchableText(value){if(typeof value==='string')return value;if(Array.isArray(value))return value.map(searchableText).join(' ');if(value&&typeof value==='object')return Object.values(value).map(searchableText).join(' ');return ''}
 const chapterSearchIndex=chapters.map((chapter,index)=>[searchableText(chapter),typeof conceptFigures!=='undefined'?searchableText(conceptFigures[index]):'',typeof lessonDiagrams!=='undefined'?searchableText(lessonDiagrams[chapter.anchor]):''].join(' ').toLocaleLowerCase());
 function searchChapters(){const query=$('#chapterSearch').value.trim().toLocaleLowerCase();let matches=0;document.querySelectorAll('#nav a[data-index]').forEach(link=>{const index=Number(link.dataset.index);const match=query!==''&&index>=0&&chapterSearchIndex[index].includes(query);link.classList.toggle('search-match',match);if(match)matches++});$('#searchStatus').textContent=query?(matches?matches+'개 장에서 찾았습니다.':'일치하는 장이 없습니다.') : ''}
-
-function flow(s){return '<div class="flow">'+s.split(/(\s*[→↔+]\s*)/).map(t=>/[→↔+]/.test(t)?'<span class="arrow">'+esc(t.trim())+'</span>':'<span class="node">'+esc(t.trim())+'</span>').join('')+'</div>'}
+function chapterHash(index){return index<0?'intro':chapters[index].anchor}
+function nav(){let html='<a href="#intro" data-index="-1"><span class="num">⌂</span>학습 안내</a>';groups.forEach((g,i)=>{html+='<div class="group">'+esc(g)+'</div>';chapters.forEach((c,j)=>{if(c.group===i)html+='<a href="#'+chapterHash(j)+'" data-index="'+j+'"><span class="num">'+String(j+1).padStart(2,'0')+'</span><span>'+esc(c.title)+'</span></a>'})});$('#nav').innerHTML=html;updateNav()}
+function updateNav(){document.querySelectorAll('#nav a').forEach(a=>{const active=Number(a.dataset.index)===current;a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})}
 
 function render(){
  const anchor = location.hash.slice(1);
- const movedChapters = guide.movedChapters || {};
- current=chapters.findIndex(c=>c.anchor===(movedChapters[anchor] || anchor));
+ current=chapters.findIndex(c=>c.anchor===anchor);
  updateNav();let html;
  if(current===-1){
-  html=guide.introHtml || '';
+  html=(guide.introLead ? '<header class="hero"><p class="lesson-lead">'+guide.introLead+'</p></header>' : '')+
+    renderLearningGuide()+(guide.introHtml || '');
  }else{
   const c=chapters[current];
   const concepts = '<div class="concept-story">'+lessonParagraphs(c.concept)+'</div>'+
     (c.instructionCards ? renderInstructionCards(c.instructionCards) : '')+
-    conceptFigures[current]+(c.mis?'<div class="mis"><strong>주의할 점</strong>'+esc(c.mis)+'</div>':'');
+    conceptFigures[current]+renderSources(c.sources)+(c.mis?'<div class="mis"><strong>주의할 점</strong>'+esc(c.mis)+'</div>':'');
   const questions = renderLessonGoals('목표', c.understandingGoals)+
     '<h3 class="lesson-subheading">프롬프트</h3>'+
     renderLessonRequests(c.prompts.map(([, text], index) => ({
@@ -285,12 +285,12 @@ function render(){
   html='<div class="lesson-reading">'+concepts+'</div>'+
   lessonStep(0, practiceGoals+preparation+'<h3 class="lesson-subheading">프롬프트</h3>'+renderPracticeRequests(c)+completionChecks)+
   (c.prompts.length ? lessonStep(1, questions) : '')+
-  '<div class="footer"><button class="step" id="prev">← 이전 장</button><button class="step" id="next" '+(current===chapters.length-1?'disabled':'')+'>다음 장 →</button></div>';
+  '<nav class="footer lesson-pagination" aria-label="장 이동"><button class="step" id="prev">← 이전 장</button><button class="step" id="next" '+(current===chapters.length-1?'disabled':'')+'>다음 장 →</button></nav>';
  }
  $('#diagramViewer').close();
  $('#lessonBody').innerHTML=html;
- addDiagramControls($('#lessonBody'), lessonDiagrams[chapters[current]?.anchor]);
- if (current >= 0) renderLessonSequences(chapters[current].anchor);
+ addDiagramControls($('#lessonBody'), lessonDiagrams[chapters[current]?.anchor], lessonSvgs[chapters[current]?.anchor]);
+ if (current >= 0) renderLessonDiagrams(chapters[current].anchor);
  $('#lessonTitle').textContent=current===-1?'학습 안내':chapters[current].title;window.scrollTo(0,0);const active=$('#nav a.active');if(active)active.scrollIntoView({block:'nearest'});closeMenu()
 }
 
@@ -301,8 +301,8 @@ function lessonStep(index, content, extraClass = '') {
     '<h2 id="lesson-step-'+index+'">'+lessonStepNames[index]+'</h2>'+content+'</section>';
 }
 
-// Load the open-source renderer only on lessons that use a sequence diagram.
-const sequenceTheme = {
+// Load the open-source renderer only on lessons that use Mermaid diagrams.
+const mermaidTheme = {
   bg: '#ffffff',
   fg: '#233b34',
   line: '#719288',
@@ -313,19 +313,19 @@ const sequenceTheme = {
   font: 'system-ui',
   transparent: true,
 };
-let sequenceRenderer;
+let mermaidRenderer;
 let nextDiagramId = 0;
 
-function getSequenceRenderer() {
-  if (!sequenceRenderer) {
-    sequenceRenderer = import('https://cdn.jsdelivr.net/npm/beautiful-mermaid@1.1.3/+esm')
+function getMermaidRenderer() {
+  if (!mermaidRenderer) {
+    mermaidRenderer = import('https://cdn.jsdelivr.net/npm/beautiful-mermaid@1.1.3/+esm')
       .then(({renderMermaidSVG}) => renderMermaidSVG)
       .catch(error => {
-        sequenceRenderer = undefined;
+        mermaidRenderer = undefined;
         throw error;
       });
   }
-  return sequenceRenderer;
+  return mermaidRenderer;
 }
 
 function prepareSequenceForDisplay(source) {
@@ -337,15 +337,23 @@ function prepareSequenceForDisplay(source) {
       (_, prefix, label) => prefix+(++number)+'. '+label);
 }
 
-function styleSequence(svg, id, title) {
+function styleMermaid(svg, id, title, description) {
   const template = document.createElement('template');
   template.innerHTML = svg.replace(/\bseq-arrow(?:-open)?\b/g, marker => id+'-'+marker);
   const rendered = template.content.querySelector('svg');
   if (!rendered) throw new Error('The sequence renderer returned no SVG.');
   rendered.id = id;
-  rendered.classList.add('sequence-svg', 'study-sequence');
+  rendered.classList.add('mermaid-svg');
   rendered.setAttribute('role', 'img');
-  if (title) rendered.setAttribute('aria-label', title);
+  const titleNode = document.createElementNS('http://www.w3.org/2000/svg', 'title');
+  const descriptionNode = document.createElementNS('http://www.w3.org/2000/svg', 'desc');
+  titleNode.id = id+'-title';
+  titleNode.textContent = title || '다이어그램';
+  descriptionNode.id = id+'-description';
+  descriptionNode.textContent = description || title || '가이드 시각화';
+  rendered.insertBefore(descriptionNode, rendered.firstChild);
+  rendered.insertBefore(titleNode, rendered.firstChild);
+  rendered.setAttribute('aria-labelledby', titleNode.id+' '+descriptionNode.id);
   // Use the site's fonts without importing a font or styling other SVGs.
   const style = rendered.querySelector('style');
   if (style) {
@@ -357,27 +365,78 @@ function styleSequence(svg, id, title) {
   return rendered;
 }
 
-async function renderLessonSequences(anchor) {
+function prepareSvg(source, id, title, description) {
+  const template = document.createElement('template');
+  template.innerHTML = source.trim();
+  const rendered = template.content.querySelector('svg');
+  if (!rendered) throw new Error('The SVG block contains no SVG element.');
+  const titleNode = rendered.querySelector('title') || document.createElementNS('http://www.w3.org/2000/svg', 'title');
+  const descriptionNode = rendered.querySelector('desc') || document.createElementNS('http://www.w3.org/2000/svg', 'desc');
+  titleNode.id = id+'-title';
+  titleNode.textContent = title || titleNode.textContent || 'SVG 그림';
+  descriptionNode.id = id+'-description';
+  descriptionNode.textContent = description || descriptionNode.textContent || titleNode.textContent;
+  rendered.prepend(descriptionNode);
+  rendered.prepend(titleNode);
+  rendered.classList.add('guide-svg');
+  rendered.setAttribute('role', 'img');
+  rendered.setAttribute('aria-labelledby', titleNode.id+' '+descriptionNode.id);
+  return rendered;
+}
+
+async function renderLessonDiagrams(anchor) {
   const sources = lessonDiagrams[anchor];
-  if (!sources) return;
-  const targets = [...document.querySelectorAll('#lessonBody .trace-block .sequence-scroll')];
-  let renderSequence;
-  try {
-    renderSequence = await getSequenceRenderer();
-  } catch (error) {
-    console.warn('Sequence renderer unavailable. Showing the existing diagrams.', error);
-    return;
-  }
-  for (const [index, target] of targets.entries()) {
-    if (!target.isConnected || !sources[index]) continue;
+  const svgs = lessonSvgs[anchor] || [];
+  if (!sources?.length && !svgs.length) return;
+  let renderMermaid;
+  if (sources?.length) {
     try {
-      const title = target.closest('.trace-block')?.querySelector('.trace-title b')?.textContent;
-      const svg = renderSequence(prepareSequenceForDisplay(sources[index]), sequenceTheme);
-      target.replaceChildren(styleSequence(svg, 'lesson-sequence-'+(++nextDiagramId), title));
+      renderMermaid = await getMermaidRenderer();
     } catch (error) {
-      console.warn('Could not draw a sequence. Showing its existing diagram.', error);
+      console.warn('Mermaid renderer unavailable. Diagram descriptions remain visible.', error);
     }
   }
+  for (const target of document.querySelectorAll('#lessonBody .mermaid-figure')) {
+    const index = Number(target.dataset.mermaidIndex);
+    const source = sources?.[index];
+    const slot = target.querySelector('.visual-output');
+    if (!source || !slot || !renderMermaid) continue;
+    const {title, description, diagram} = mermaidMetadata(source);
+    try {
+      const isSequence = /^\s*sequenceDiagram\b/.test(diagram);
+      const renderSource = isSequence ? prepareSequenceForDisplay(diagram) : diagram;
+      const svg = renderMermaid(renderSource, mermaidTheme);
+      slot.replaceChildren(styleMermaid(svg, 'guide-mermaid-'+(++nextDiagramId), title, description));
+    } catch (error) {
+      slot.textContent = 'Mermaid 그림을 표시하지 못했습니다.';
+      console.warn('Could not render Mermaid diagram.', error);
+    }
+  }
+  for (const target of document.querySelectorAll('#lessonBody .svg-figure')) {
+    const index = Number(target.dataset.svgIndex);
+    const source = svgs[index];
+    const slot = target.querySelector('.visual-output');
+    if (!source || !slot) continue;
+    try {
+      const title = target.querySelector('h3')?.textContent || 'SVG 그림';
+      const description = target.querySelector('figcaption')?.textContent || '';
+      slot.replaceChildren(prepareSvg(source, 'guide-svg-'+(++nextDiagramId), title, description));
+    } catch (error) {
+      slot.textContent = 'SVG 그림을 표시하지 못했습니다.';
+      console.warn('Could not render SVG diagram.', error);
+    }
+  }
+}
+
+function renderSources(sources) {
+  if (!sources.length) return '';
+  const items = sources.map(([label, url]) => {
+    const content = /^https?:\/\//i.test(url)
+      ? '<a href="' + esc(url) + '">' + esc(label) + '<span aria-hidden="true">↗</span></a>'
+      : '<span class="lesson-source-text">' + esc(label) + '</span>';
+    return '<li>' + content + '</li>';
+  });
+  return '<section class="lesson-sources"><h2>참고 자료</h2><ul>' + items.join('') + '</ul></section>';
 }
 
 function renderLessonGoals(title, goals, className = '') {
@@ -404,8 +463,8 @@ function instructionMarkdown(title, paragraphs) {
 
 function practiceRequest(chapter, request, index) {
   const isFirstRequest = index === 0;
-  const parts = [request, isFirstRequest ? chapter.practiceNote : '', chapter.practiceStepNotes?.[index], chapter.mis].filter(Boolean);
-  if (index === (chapter.instructionStep ?? 0)) {
+  const parts = [request, isFirstRequest ? chapter.practiceNote : '', chapter.mis].filter(Boolean);
+  if (index + 2 === chapter.instructionPrompt) {
     for (const {title, paragraphs} of chapter.instructionCards || []) {
       parts.push(instructionMarkdown(title, paragraphs));
     }
@@ -413,13 +472,10 @@ function practiceRequest(chapter, request, index) {
   return parts.join('\n\n');
 }
 
-function addDiagramControls(body, sequences = []) {
-  let sequenceIndex = 0;
-  const diagrams = body.querySelectorAll('.trace-block .sequence-scroll, figure.lesson-visual:not(.trace-figure)');
+function addDiagramControls(body, mermaidSources = [], svgSources = []) {
+  const diagrams = body.querySelectorAll('figure.mermaid-figure, figure.svg-figure, figure.guide-figure');
   for (const diagram of diagrams) {
-    const card = diagram.closest('.trace-block');
-    const title = (card?.querySelector('.trace-title b') ||
-      diagram.querySelector('h3, figcaption'))?.textContent.trim() || '다이어그램';
+    const title = diagram.querySelector('h3, figcaption')?.textContent.trim() || '다이어그램';
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'message-copy diagram-expand';
@@ -444,29 +500,26 @@ function addDiagramControls(body, sequences = []) {
       viewer.showModal();
       content.scrollTop = 0;
     });
-    if (card) {
-      const source = sequences[sequenceIndex++];
-      if (source) {
-        const markdown = '```mermaid\n'+source.trim()+'\n```';
-        diagram.insertAdjacentHTML('beforebegin', copyButton(title+' 시퀀스', markdown, 'diagram-copy'));
-      }
-      diagram.before(button);
-    } else {
-      const frame = document.createElement('div');
-      frame.className = 'diagram-frame';
-      diagram.before(frame);
-      frame.append(button, diagram);
+    let source = '';
+    let language = '';
+    if (diagram.classList.contains('mermaid-figure')) {
+      source = mermaidSources[Number(diagram.dataset.mermaidIndex)] || '';
+      language = 'mermaid';
+    } else if (diagram.classList.contains('svg-figure')) {
+      source = svgSources[Number(diagram.dataset.svgIndex)] || '';
+      language = 'svg';
     }
+    const frame = document.createElement('div');
+    frame.className = 'diagram-frame';
+    diagram.before(frame);
+    if (source) {
+      frame.insertAdjacentHTML('beforeend', copyButton(title+' '+language+' 복사', '```'+language+'\n'+source.trim()+'\n```', 'diagram-copy'));
+    }
+    frame.append(button, diagram);
   }
 }
 function copyButton(label, copyText, extraClass = '') {
   return '<button type="button" class="message-copy'+(extraClass ? ' '+extraClass : '')+'" data-copy-message="'+esc(copyText)+'" aria-label="'+esc(label+' 복사')+'" title="복사"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg></button>';
-}
-
-function promptBubble(kind, message, title = '') {
-  return '<div class="lesson-message"><div class="message-bubble">'+
-    '<p class="message-text">'+esc(message)+'</p>'+
-    copyButton(title || kind, message)+'</div></div>';
 }
 
 function renderLessonRequests(requests, numbered = false) {
@@ -477,7 +530,7 @@ function renderLessonRequests(requests, numbered = false) {
       (numbered ? '<span class="practice-number" aria-hidden="true">'+number+'.</span>' : '')+
       '<p class="message-text">'+esc(text)+'</p>'+
       copyButton(label, copyText)+
-      (purpose ? '<p class="lesson-request-purpose">('+esc(purpose)+')</p>' : '')+'</li>'; 
+      (purpose ? '<p class="lesson-request-purpose">('+esc(purpose)+')</p>' : '')+'</li>';
   }).join('')+'</'+tag+'>';
 }
 
@@ -557,9 +610,9 @@ async function copy(text) {
 $('#main').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if (b.hasAttribute('data-copy-message')) {
   copy(b.dataset.copyMessage);
 } else if(b.id==='prev')go(current-1);else if(b.id==='next'&&current<chapters.length-1)go(current+1)});
-window.addEventListener('hashchange',render);document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!desktopViewport.matches&&mobileOpen){closeMenu();$('#menu').focus()}});$('#chapterSearch').addEventListener('input',searchChapters);render();
+window.addEventListener('hashchange',render);document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!desktopViewport.matches&&mobileOpen){closeMenu();$('#menu').focus()}});nav();$('#chapterSearch').addEventListener('input',searchChapters);render();
 })().catch(error => {
-  const main = document.querySelector('#main');
+  const main = document.querySelector('#main, #guide-app');
   if (main) main.innerHTML = '<section class="section"><h1>가이드를 불러오지 못했습니다</h1><p>페이지를 웹 서버에서 열고 다시 시도해 주세요.</p></section>';
   console.error(error);
 });

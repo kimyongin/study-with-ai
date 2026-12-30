@@ -1,5 +1,5 @@
 ---
-anchor: google-login-setup
+anchor: lesson-14
 ---
 
 # Google 로그인 준비하기
@@ -10,11 +10,11 @@ anchor: google-login-setup
 
 로그인 설정은 에이전트에게 맡깁니다. 내가 직접 해야 할 일이 있으면 안내받은 화면에서 진행합니다. 준비가 끝나면 내 컴퓨터에서 앱을 열어 로그인과 로그아웃을 해 보고, 두 번째 계정으로도 앱에 들어올 수 있는지 확인합니다.
 
-```html-figure
-<figure class="lesson-visual trace-figure"><h3>로그인 버튼을 누르면 무엇이 보일까?</h3><div class="trace-block"><div class="trace-title"><b>Google로 로그인</b></div><div class="sequence-scroll"><ol class="sequence-readable"><li>앱에서 Google 로그인 버튼을 누릅니다.</li><li>Google 화면에서 사용할 계정을 선택합니다.</li><li>앱으로 돌아오면 내 계정이 보입니다.</li></ol></div></div><div class="trace-block"><div class="trace-title"><b>앱에서 로그아웃</b></div><div class="sequence-scroll"><ol class="sequence-readable"><li>앱에서 로그아웃을 누릅니다.</li><li>계정 표시가 사라지고 로그인 버튼이 다시 보입니다.</li></ol></div></div></figure>
-```
+
 
 ```mermaid
+%% title: Google 로그인 흐름
+%% description: 브라우저와 Supabase Auth, Google 사이에서 로그인 요청과 결과가 오갑니다.
 sequenceDiagram
     autonumber
     actor U as 사용자
@@ -32,6 +32,8 @@ sequenceDiagram
 ```
 
 ```mermaid
+%% title: 로그아웃 흐름
+%% description: 브라우저가 Supabase Auth에 로그아웃을 요청하고 로그인 표시를 지웁니다.
 sequenceDiagram
     autonumber
     actor U as 사용자

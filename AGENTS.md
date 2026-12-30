@@ -1,17 +1,8 @@
-# 이 저장소에서 학습 가이드 작성하기
+# 저장소 작업 지침
 
-가이드의 구조를 설계하거나 장을 작성·수정할 때 [write-study-guide 스킬](.agents/skills/write-study-guide/SKILL.md)을 사용합니다.
-
-이 가이드의 섹션별 완성 기준은 [README](README.md), 용어는 [가이드 용어집](GLOSSARY.md)을 따릅니다. [실습 프로젝트 지침](starter/AGENTS.md)은 학습자가 사용할 예시입니다.
-
-## 이 가이드의 프롬프트 형식
-
-- 실습하기의 1번 메시지에는 학습자가 바라는 결과를 짧게 적습니다. 2번 메시지에서는 지금 열린 폴더, 문서 또는 화면을 살펴 무엇을 준비하거나 확인할지 묻습니다.
-- 각 장의 실습하기와 이해하기에는 각각 두 개 이상의 프롬프트를 둡니다. 이해 목표는 불릿으로 적고 각 질문과 같은 순서로 맞춥니다.
-
-## 가이드 웹페이지 구조
-
-- 가이드별 원본은 `guides/<guide-id>/guide.md`와 `guides/<guide-id>/chapters/*.md`에 Markdown으로 둡니다. 메뉴, 검색, 장 이동, 본문 섹션, 복사 버튼, 다이어그램과 반응형 LNB 렌더링은 `assets/guide-runtime.js`와 `assets/guide-runtime.css`를 함께 사용합니다.
-- 새 가이드는 [가이드 추가 안내](guides/README.md)의 Markdown 구조와 섹션 이름을 따릅니다. 가이드마다 LNB나 장 렌더러를 복사해 별도 구현하지 않습니다.
-- 번호 목록의 각 프롬프트는 첫 문단에 쓰고 목적은 다음 들여쓴 괄호 문단에 씁니다. 목표와 직접 확인 항목은 불릿 목록으로 씁니다.
-- 새 화면 요소나 렌더링 동작은 공통 런타임에 추가하고, 내용 차이는 Markdown으로 표현합니다. 기존 복합 그림은 그대로 보존하고 새 그림은 Mermaid나 Markdown 표처럼 편집할 수 있는 형식을 우선합니다.
+- 이 저장소는 여러 학습 가이드를 제공하는 정적 사이트입니다. 가이드별 원본은 `guides/<guide-id>/`에 둡니다.
+- 공통 LNB, 검색, 장 이동, Markdown 렌더링과 다이어그램 뷰어는 `assets/guide-runtime.js`와 `assets/guide-runtime.css`에서 관리합니다. 가이드별 그림과 시안 스타일은 각 가이드의 `guide.css`에 둡니다.
+- 가이드 구조와 Markdown 작성 형식은 [가이드 형식 안내](.agents/skills/write-study-guide/FORMAT.md)를 따릅니다. 각 가이드의 학습 목표와 실습 조건은 해당 가이드의 Markdown에서, 용어는 해당 폴더의 `GLOSSARY.md`에서 관리합니다. 가이드별 추가 작성 지침이 필요할 때만 해당 폴더에 `AGENTS.md`를 둡니다.
+- 가이드 콘텐츠를 수정할 때는 [write-study-guide 스킬](.agents/skills/write-study-guide/SKILL.md)과 해당 가이드의 지침을 함께 확인하고, 다른 가이드의 용어와 예시를 끌어오지 않습니다.
+- 공통 렌더러를 바꿀 때는 현재 모든 가이드에 적용되는지 확인합니다. 가이드 하나에만 필요한 화면이나 규칙은 그 가이드 폴더에 둡니다.
+- 빌드할 때 `guides/*/guide.md`를 찾아 홈 목록을 만듭니다. 가이드 진입 페이지는 `guides/index.html`을 공유합니다.

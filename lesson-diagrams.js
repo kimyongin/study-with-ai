@@ -71,15 +71,15 @@ const lessonDiagrams = {
     autonumber
     actor U as 사용자
     participant B as 브라우저
-    participant A as Supabase API
-    participant D as 데이터베이스
-    U->>B: 할 일 목록 열기
-    B->>A: 책 읽기가 있는 할 일 목록 요청
-    A->>D: 읽을 수 있는 항목 조회
-    D-->>A: 번호 1 · 제목 책 읽기 · 미완료
-    A-->>B: 제목과 완료 여부를 담은 JSON
-    B-->>U: 책 읽기 표시
-    Note over A,D: 임시로 읽기를 허용했다면 확인 후 설정 복원`,
+    participant S as Supabase
+    U->>B: 운동하기 추가 후 완료
+    B->>S: 할 일과 완료 상태 저장 요청
+    U->>B: 앱 다시 열기
+    B->>S: 할 일 목록 요청
+    S-->>B: 저장한 운동하기와 완료 상태
+    B-->>U: 운동하기와 완료 표시
+    U->>B: 운동하기 삭제
+    B->>S: 해당 할 일 삭제 요청`,
   ],
   'chapter-18': [
     `sequenceDiagram

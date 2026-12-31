@@ -36,7 +36,7 @@
   <path class="back" d="M1010 470H870"/>
   <path class="arrow" d="M1170 420H1260"/>
   <path class="back" d="M1260 475H1170"/>
-  <path class="arrow" d="M1180 220V385"/>
+  <path class="arrow" d="M1190 220V450H1170"/>
   <path class="arrow" d="M760 535V675"/>
   <path class="back" d="M810 675V535"/>
   <path class="arrow" d="M870 725H1110"/>
@@ -56,7 +56,7 @@
   <text class="label" x="940" y="500">분류 제안 저장</text>
   <text class="label" x="1215" y="405">분류 요청</text>
   <text class="label" x="1215" y="500">분류 응답</text>
-  <circle class="step" cx="1208" cy="268" r="15"/><text class="step-text" x="1208" y="268">4</text><text class="label" x="1208" y="306">문의 처리</text>
+  <circle class="step" cx="1208" cy="268" r="15"/><text class="step-text" x="1208" y="268">4</text><text class="label" x="1240" y="306">문의 처리</text>
   <text class="label" x="705" y="600">문의 · 승인 답변 조회</text>
   <text class="label" x="875" y="620">초안 · 참고 ID 저장</text>
   <text class="label" x="990" y="710">답변 생성 요청</text>

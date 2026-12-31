@@ -13,7 +13,7 @@ anchor: lesson-01
 아래 그림은 손그림의 CS 서비스, 수집 기능, 두 DB, 분류 데몬, 답변 생성 데몬, LLM API, 운영 도구를 따라 문의가 흐르는 길을 보여줍니다. 임베딩 검색은 전체 길을 복잡하게 만들지 않도록 03장에서 별도 보조 흐름으로 다룹니다.
 
 ```html-figure
-<figure class="guide-figure support-overview"><h3>문의가 접수돼 확정 답변으로 이어지는 전체 구성</h3><img src="./support-workflow/overview.svg" alt="고객 문의가 CS 서비스와 수집 기능을 거쳐 문의 원본 DB에 저장되고, 분류 데몬과 답변 생성 데몬이 LLM API 및 문의 처리 DB를 사용하며, 운영자가 CS 운영 도구에서 결과를 검수해 확정 답변을 CS 서비스에 전달하는 전체 시스템 구성"><figcaption>전체 흐름에서 접수·분류·검수·답변 생성이 연결되는 모습을 봅니다. 화살표는 데이터 전달과 API 호출 방향을 나타냅니다. 임베딩은 처리 DB에 붙는 보조 검색 경로로 별도 설명합니다.</figcaption></figure>
+<figure class="guide-figure support-overview"><h3>문의가 접수돼 확정 답변으로 이어지는 전체 구성</h3><img src="./support-workflow/overview.svg" alt="고객 문의가 CS 서비스와 수집 기능을 거쳐 문의 원본 DB에 저장되고, 분류 데몬과 답변 생성 데몬이 LLM API 및 문의 처리 DB를 사용하며, 운영자가 CS 운영 도구에서 결과를 검수해 확정 답변을 CS 서비스에 전달하는 전체 시스템 구성"><figcaption>전체 흐름에서 접수·분류·검수·답변 생성이 연결되는 모습을 봅니다. 화살표는 데이터 전달과 API 호출 방향을 나타냅니다. 임베딩은 처리 DB에 붙는 보조 검색 경로로 별도 설명합니다. <a href="./support-workflow/overview.drawio" download>draw.io 원본 다운로드</a></figcaption></figure>
 ```
 
 문의의 현재 위치는 상태로 표시합니다. 이름은 기존 시스템의 규칙에 맞추되, AI가 만든 결과와 사람의 확정 결과가 뒤섞이지 않게 합니다.

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
   <title id="title">문의 분류와 답변 생성 전체 시스템 구성</title>
-  <desc id="desc">장 04 · AI 분류 제안. 주황색 번호가 붙은 화살표가 이 장에서 다루는 흐름입니다. 고객 문의가 CS 서비스와 수집 기능을 거쳐 원본 DB에 저장됩니다. 분류 데몬과 답변 생성 데몬이 처리 DB와 LLM API를 사용하고, 운영자가 검수한 결과는 CS 서비스로 전달됩니다.</desc>
+  <desc id="desc">04단계: 사람의 분류 검수와 저장. 번호가 붙은 주황색 화살표가 이 장에서 구현하는 데이터 흐름입니다. 고객 문의가 CS 서비스와 수집 기능을 거쳐 원본 DB에 저장됩니다. 분류 데몬과 답변 생성 데몬이 처리 DB와 LLM API를 사용하고, 운영자가 검수한 결과는 CS 서비스로 전달됩니다.</desc>
   <defs>
     <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
       <path d="M1 1L7 4L1 7" fill="none" stroke="#667c70" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
@@ -12,6 +12,9 @@
  .edge-label{font:600 13px system-ui,sans-serif;fill:#566b60;text-anchor:middle;paint-order:stroke;stroke:#fbfcfb;stroke-width:7px;stroke-linejoin:round}
  .legend-label{font:600 13px system-ui,sans-serif;fill:#40584a}
  </style>
+    <marker id="arrow-highlight" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M1 1L7 4L1 7" fill="none" stroke="#c47700" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+    </marker>
   </defs>
   <rect width="1440" height="900" rx="18" fill="#fbfcfb" />
   <text class="diagram-title" x="720" y="46">문의가 접수되어 사람이 확정한 답변으로 이어지는 전체 구성</text>
@@ -19,11 +22,11 @@
   <path d="M625 180L525 180" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)" />
   <path d="M815 180L915 180" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)" />
   <path d="M365 420L365 230" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)" />
-  <path d="M235 470L335 470" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)" />
-  <path d="M525 445L625 445" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)" />
-  <path d="M625 495L525 495" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M235 470L335 470" fill="none" stroke="#c47700" stroke-width="3.5" marker-end="url(#arrow-highlight)" />
+  <path d="M525 445L625 445" fill="none" stroke="#c47700" stroke-width="3.5" marker-end="url(#arrow-highlight)" />
+  <path d="M625 495L525 495" fill="none" stroke="#c47700" stroke-width="3.5" marker-end="url(#arrow-highlight)" />
   <path d="M815 445L915 445" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)" />
-  <path d="M915 495L815 495" fill="none" stroke="#c47700" stroke-width="3.5" marker-end="url(#arrow)" />
+  <path d="M915 495L815 495" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)" />
   <path d="M1105 445L1205 445" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)" />
   <path d="M1205 495L1105 495" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)" />
   <path d="M1010 230L1010 420" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)" />
@@ -38,12 +41,12 @@
     <tspan x="410" dy="-7">확정 답변</tspan>
     <tspan x="410" dy="16">전달</tspan>
   </text>
-  <text class="edge-label" x="285" y="440">문의 검수</text>
-  <text class="edge-label" x="575" y="425">검수 결과 저장</text>
-  <text class="edge-label" x="575" y="535">제안 · 초안 조회</text>
+  <text class="edge-label" x="285" y="440" style="fill:#965c00">④ 문의 검수</text>
+  <text class="edge-label" x="575" y="425" style="fill:#965c00">④ 검수 결과 저장</text>
+  <text class="edge-label" x="575" y="535" style="fill:#965c00">④ 제안 · 초안 조회</text>
   <text class="edge-label" x="865" y="425">대기 문의·사례</text>
   <text class="edge-label" x="865" y="535">분류 결과 저장</text>
-  <text class="edge-label" x="1155" y="425" fill="#965c00" style="fill:#965c00">④ 분류 요청</text>
+  <text class="edge-label" x="1155" y="425">분류 요청</text>
   <text class="edge-label" x="1155" y="535">분류 응답</text>
   <text class="edge-label" x="1045" y="326">
     <tspan x="1045" dy="-7">처리 대상</tspan>

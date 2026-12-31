@@ -1,28 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 340" role="img" aria-labelledby="title desc">
   <title id="title">문의와 검수 기록의 벡터 생성 흐름</title>
-  <desc id="desc">문의 원본 DB의 문의와 문의 처리 DB의 코멘트 및 승인 답변이 임베딩 작업으로 전달됩니다. 임베딩 작업이 임베딩 API에서 벡터를 받아 문의 처리 DB에 모델 버전과 함께 저장합니다.</desc>
+  <desc id="desc">문의 텍스트와 검수 코멘트를 읽어 임베딩 API로 벡터를 만들고 처리 DB에 저장합니다. 모든 화살표는 ② 문의 벡터화 단계입니다.</desc>
   <defs>
     <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
       <path d="M1 1L7 4L1 7" fill="none" stroke="#667c70" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
     </marker>
     <style>.title{font:700 18px system-ui,sans-serif;fill:#243a30;text-anchor:middle}.node-title{font:700 16px system-ui,sans-serif;fill:#243a30;text-anchor:middle}.detail{font:600 12px system-ui,sans-serif;fill:#40584a;text-anchor:middle}.label{font:600 12px system-ui,sans-serif;fill:#566b60;text-anchor:middle;paint-order:stroke;stroke:#fbfcfb;stroke-width:6px;stroke-linejoin:round}</style>
+    <marker id="arrow-highlight" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M1 1L7 4L1 7" fill="none" stroke="#c47700" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+    </marker>
   </defs>
   <rect width="860" height="340" rx="14" fill="#fbfcfb" />
   <text class="title" x="430" y="24">검색용 벡터를 만드는 보조 흐름</text>
-  <path d="M220 80L330 80" fill="none" stroke="#c47700" stroke-width="3.5" marker-end="url(#arrow)" />
-  <path d="M520 65L630 65" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)" />
-  <path d="M630 105L520 105" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)" />
-  <path d="M395 210L395 130" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)" />
-  <path d="M455 130L455 210" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)" />
-  <text class="label" x="275" y="50">문의 원문</text>
-  <text class="label" x="575" y="48" fill="#965c00" style="fill:#965c00">③ 임베딩 요청</text>
-  <text class="label" x="575" y="122">벡터 응답</text>
-  <text class="label" x="342" y="181">
-    <tspan x="342" dy="-7">검수 코멘트</tspan>
+  <path d="M220 80L330 80" fill="none" stroke="#c47700" stroke-width="3.5" marker-end="url(#arrow-highlight)" />
+  <path d="M520 65L630 65" fill="none" stroke="#c47700" stroke-width="3.5" marker-end="url(#arrow-highlight)" />
+  <path d="M630 105L520 105" fill="none" stroke="#c47700" stroke-width="3.5" marker-end="url(#arrow-highlight)" />
+  <path d="M395 210L395 130" fill="none" stroke="#c47700" stroke-width="3.5" marker-end="url(#arrow-highlight)" />
+  <path d="M455 130L455 210" fill="none" stroke="#c47700" stroke-width="3.5" marker-end="url(#arrow-highlight)" />
+  <text class="label" x="275" y="50" style="fill:#965c00">② 문의 원문</text>
+  <text class="label" x="575" y="48" style="fill:#965c00">② 임베딩 요청</text>
+  <text class="label" x="575" y="122" style="fill:#965c00">② 벡터 응답</text>
+  <text class="label" x="342" y="181" style="fill:#965c00">
+    <tspan x="342" dy="-7">② 검수 코멘트</tspan>
     <tspan x="342" dy="16">조회</tspan>
   </text>
-  <text class="label" x="508" y="181">
-    <tspan x="508" dy="-7">임베딩 벡터</tspan>
+  <text class="label" x="508" y="181" style="fill:#965c00">
+    <tspan x="508" dy="-7">② 임베딩 벡터</tspan>
     <tspan x="508" dy="16">저장</tspan>
   </text>
   <rect x="30" y="30" width="190" height="100" rx="15" fill="#e2f4e9" stroke="#188251" stroke-width="2" />

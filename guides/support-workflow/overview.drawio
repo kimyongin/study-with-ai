@@ -1,20 +1,20 @@
 <?xml version='1.0' encoding='utf-8'?>
 <mxfile host="app.diagrams.net" modified="2025-01-01T00:00:00.000Z" agent="Codex" version="24.7.17" type="device" pages="6">
-  <diagram id="chapter-01" name="01 · 문의 접수와 원문 저장">
+  <diagram id="chapter-01" name="01 · 문의 접수·원문 저장">
     <mxGraphModel dx="1440" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1440" pageHeight="900" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="customer" value="&lt;b&gt;고객&lt;/b&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#fff5d9;strokeColor=#c69a37;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
+        <mxCell id="customer" value="&lt;b&gt;고객&lt;/b&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#fff5d9;strokeColor=#c69a37;strokeWidth=3;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="45" y="130" width="190" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="cs" value="&lt;b&gt;CS 서비스&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;문의 접수 · 답변 전달&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#f3f7f4;strokeColor=#9db5a6;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
+        <mxCell id="cs" value="&lt;b&gt;CS 서비스&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;문의 접수 · 답변 전달&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#f3f7f4;strokeColor=#9db5a6;strokeWidth=3;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="335" y="130" width="190" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="collector" value="&lt;b&gt;문의 수집 기능&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;CS 문의 수집&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#f3f7f4;strokeColor=#9db5a6;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
+        <mxCell id="collector" value="&lt;b&gt;문의 수집 기능&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;CS 문의 수집&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#f3f7f4;strokeColor=#9db5a6;strokeWidth=3;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="625" y="130" width="190" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="original_db" value="&lt;table width=&quot;100%&quot; height=&quot;100%&quot; cellspacing=&quot;0&quot; cellpadding=&quot;0&quot;&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td align=&quot;right&quot;&gt;&lt;span style=&quot;border:1px solid #188251;background-color:#f3faf6;border-radius:6px;padding:3px 6px;color:#18784c;font-size:12px;font-weight:bold&quot;&gt;▤ DB&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;b&gt;문의 원본 DB&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;span style=&quot;font-size:12px;color:#40584a&quot;&gt;수집된 원문&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#e2f4e9;strokeColor=#188251;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
+        <mxCell id="original_db" value="&lt;table width=&quot;100%&quot; height=&quot;100%&quot; cellspacing=&quot;0&quot; cellpadding=&quot;0&quot;&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td align=&quot;right&quot;&gt;&lt;span style=&quot;border:1px solid #188251;background-color:#f3faf6;border-radius:6px;padding:3px 6px;color:#18784c;font-size:12px;font-weight:bold&quot;&gt;▤ DB&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;b&gt;문의 원본 DB&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;span style=&quot;font-size:12px;color:#40584a&quot;&gt;수집된 원문&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#e2f4e9;strokeColor=#188251;strokeWidth=3;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="915" y="130" width="190" height="100" as="geometry" />
         </mxCell>
         <mxCell id="operator" value="&lt;b&gt;운영자&lt;/b&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#fff5d9;strokeColor=#c69a37;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
@@ -38,82 +38,82 @@
         <mxCell id="llm_reply" value="&lt;b&gt;LLM API&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;답변 생성&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#eee8fb;strokeColor=#7954c7;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="915" y="700" width="190" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="e1" value="① 문의 등록" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="customer" target="cs">
+        <mxCell id="e1" value="&lt;span style=&quot;font-size:23px;font-weight:bold;color:#b46100&quot;&gt;①&lt;/span&gt; &lt;span style=&quot;font-size:14px;font-weight:bold;color:#965c00&quot;&gt;문의 등록&lt;/span&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=14;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="customer" target="cs">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e2" value="① 문의 가져오기" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="collector" target="cs">
+        <mxCell id="e2" value="&lt;span style=&quot;font-size:23px;font-weight:bold;color:#b46100&quot;&gt;①&lt;/span&gt; &lt;span style=&quot;font-size:14px;font-weight:bold;color:#965c00&quot;&gt;등록 문의 수집&lt;/span&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=14;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="collector" target="cs">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e3" value="① 원문 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="collector" target="original_db">
+        <mxCell id="e3" value="&lt;span style=&quot;font-size:23px;font-weight:bold;color:#b46100&quot;&gt;①&lt;/span&gt; &lt;span style=&quot;font-size:14px;font-weight:bold;color:#965c00&quot;&gt;원문·ID 저장&lt;/span&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=14;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="collector" target="original_db">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e4" value="확정 답변&lt;br&gt;전달" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.16;exitY=0;exitDx=0;exitDy=0;entryX=0.16;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="cs">
+        <mxCell id="e4" value="확정 답변&lt;br&gt;전달" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.16;exitY=0;exitDx=0;exitDy=0;entryX=0.16;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="cs">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="45" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e5" value="문의 검수" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="operator" target="cs_tool">
+        <mxCell id="e5" value="문의 검수" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="operator" target="cs_tool">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e6" value="검수 결과 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="processing_db">
+        <mxCell id="e6" value="검수 결과 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="processing_db">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-20.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e7" value="제안 · 초안 조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="cs_tool">
+        <mxCell id="e7" value="제안 · 초안 조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="cs_tool">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="40.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e8" value="대기 문의·사례" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="classifier">
+        <mxCell id="e8" value="대기 문의·사례" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="classifier">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-20.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e9" value="분류 결과 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="classifier" target="processing_db">
+        <mxCell id="e9" value="분류 결과 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="classifier" target="processing_db">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="40.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e10" value="분류 요청" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="classifier" target="llm_classify">
+        <mxCell id="e10" value="분류 요청" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="classifier" target="llm_classify">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-20.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e11" value="분류 응답" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="llm_classify" target="classifier">
+        <mxCell id="e11" value="분류 응답" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="llm_classify" target="classifier">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="40.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e12" value="처리 대상&lt;br&gt;문의" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="original_db" target="classifier">
+        <mxCell id="e12" value="문의 원문&lt;br&gt;조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="original_db" target="classifier">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="35" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e13" value="문의·승인 답변&lt;br&gt;조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.26;exitY=1;exitDx=0;exitDy=0;entryX=0.26;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="reply_daemon">
+        <mxCell id="e13" value="유사 문의·승인 답변&lt;br&gt;조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.26;exitY=1;exitDx=0;exitDy=0;entryX=0.26;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="reply_daemon">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="-50" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e14" value="초안·참고 ID&lt;br&gt;저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.74;exitY=0;exitDx=0;exitDy=0;entryX=0.74;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="reply_daemon" target="processing_db">
+        <mxCell id="e14" value="초안·참고 ID&lt;br&gt;저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.74;exitY=0;exitDx=0;exitDy=0;entryX=0.74;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="reply_daemon" target="processing_db">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="50" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e15" value="답변 생성 요청" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="reply_daemon" target="llm_reply">
+        <mxCell id="e15" value="답변 생성 요청" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="reply_daemon" target="llm_reply">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-40.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e16" value="초안 반환" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.8;exitDx=0;exitDy=0;entryX=1;entryY=0.8;entryDx=0;entryDy=0;" edge="1" parent="1" source="llm_reply" target="reply_daemon">
+        <mxCell id="e16" value="초안 반환" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.8;exitDx=0;exitDy=0;entryX=1;entryY=0.8;entryDx=0;entryDy=0;" edge="1" parent="1" source="llm_reply" target="reply_daemon">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="30.0" as="offset" />
           </mxGeometry>
@@ -154,7 +154,7 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram id="chapter-02" name="02 · 문의 벡터화와 유사도 검색">
+  <diagram id="chapter-02" name="02 · 문의 벡터화·유사 검색">
     <mxGraphModel dx="1440" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1440" pageHeight="900" math="0" shadow="0">
       <root>
         <mxCell id="0" />
@@ -168,7 +168,7 @@
         <mxCell id="collector" value="&lt;b&gt;문의 수집 기능&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;CS 문의 수집&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#f3f7f4;strokeColor=#9db5a6;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="625" y="130" width="190" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="original_db" value="&lt;table width=&quot;100%&quot; height=&quot;100%&quot; cellspacing=&quot;0&quot; cellpadding=&quot;0&quot;&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td align=&quot;right&quot;&gt;&lt;span style=&quot;border:1px solid #188251;background-color:#f3faf6;border-radius:6px;padding:3px 6px;color:#18784c;font-size:12px;font-weight:bold&quot;&gt;▤ DB&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;b&gt;문의 원본 DB&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;span style=&quot;font-size:12px;color:#40584a&quot;&gt;수집된 원문&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#e2f4e9;strokeColor=#188251;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
+        <mxCell id="original_db" value="&lt;table width=&quot;100%&quot; height=&quot;100%&quot; cellspacing=&quot;0&quot; cellpadding=&quot;0&quot;&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td align=&quot;right&quot;&gt;&lt;span style=&quot;border:1px solid #188251;background-color:#f3faf6;border-radius:6px;padding:3px 6px;color:#18784c;font-size:12px;font-weight:bold&quot;&gt;▤ DB&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;b&gt;문의 원본 DB&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;span style=&quot;font-size:12px;color:#40584a&quot;&gt;수집된 원문&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#e2f4e9;strokeColor=#188251;strokeWidth=3;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="915" y="130" width="190" height="100" as="geometry" />
         </mxCell>
         <mxCell id="operator" value="&lt;b&gt;운영자&lt;/b&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#fff5d9;strokeColor=#c69a37;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
@@ -177,10 +177,10 @@
         <mxCell id="cs_tool" value="&lt;b&gt;CS 운영 도구&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;분류 · 답변 검수&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#f3f7f4;strokeColor=#9db5a6;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="335" y="420" width="190" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="processing_db" value="&lt;table width=&quot;100%&quot; height=&quot;100%&quot; cellspacing=&quot;0&quot; cellpadding=&quot;0&quot;&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td align=&quot;right&quot;&gt;&lt;span style=&quot;border:1px solid #188251;background-color:#f3faf6;border-radius:6px;padding:3px 6px;color:#18784c;font-size:12px;font-weight:bold&quot;&gt;▤ DB&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;b&gt;문의 처리 DB&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;span style=&quot;font-size:12px;color:#40584a&quot;&gt;분류 · 검수 · 벡터&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#e2f4e9;strokeColor=#188251;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
+        <mxCell id="processing_db" value="&lt;table width=&quot;100%&quot; height=&quot;100%&quot; cellspacing=&quot;0&quot; cellpadding=&quot;0&quot;&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td align=&quot;right&quot;&gt;&lt;span style=&quot;border:1px solid #188251;background-color:#f3faf6;border-radius:6px;padding:3px 6px;color:#18784c;font-size:12px;font-weight:bold&quot;&gt;▤ DB&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;b&gt;문의 처리 DB&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;span style=&quot;font-size:12px;color:#40584a&quot;&gt;분류 · 검수 · 벡터&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#e2f4e9;strokeColor=#188251;strokeWidth=3;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="625" y="420" width="190" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="classifier" value="&lt;b&gt;분류 데몬&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;1차 분류&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#fff7e5;strokeColor=#b67a08;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
+        <mxCell id="classifier" value="&lt;b&gt;분류 데몬&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;1차 분류&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#fff7e5;strokeColor=#b67a08;strokeWidth=3;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="915" y="420" width="190" height="100" as="geometry" />
         </mxCell>
         <mxCell id="llm_classify" value="&lt;b&gt;LLM API&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;분류&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#eee8fb;strokeColor=#7954c7;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
@@ -192,82 +192,82 @@
         <mxCell id="llm_reply" value="&lt;b&gt;LLM API&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;답변 생성&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#eee8fb;strokeColor=#7954c7;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="915" y="700" width="190" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="e1" value="문의 등록" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="customer" target="cs">
+        <mxCell id="e1" value="문의 등록" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="customer" target="cs">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e2" value="문의 가져오기" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="collector" target="cs">
+        <mxCell id="e2" value="문의 가져오기" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="collector" target="cs">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e3" value="원문 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="collector" target="original_db">
+        <mxCell id="e3" value="원문 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="collector" target="original_db">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e4" value="확정 답변&lt;br&gt;전달" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.16;exitY=0;exitDx=0;exitDy=0;entryX=0.16;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="cs">
+        <mxCell id="e4" value="확정 답변&lt;br&gt;전달" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.16;exitY=0;exitDx=0;exitDy=0;entryX=0.16;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="cs">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="45" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e5" value="문의 검수" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="operator" target="cs_tool">
+        <mxCell id="e5" value="문의 검수" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="operator" target="cs_tool">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e6" value="검수 결과 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="processing_db">
+        <mxCell id="e6" value="검수 결과 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="processing_db">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-20.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e7" value="제안 · 초안 조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="cs_tool">
+        <mxCell id="e7" value="제안 · 초안 조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="cs_tool">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="40.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e8" value="② 대기 문의·사례" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="classifier">
+        <mxCell id="e8" value="&lt;span style=&quot;font-size:23px;font-weight:bold;color:#b46100&quot;&gt;②&lt;/span&gt; &lt;span style=&quot;font-size:14px;font-weight:bold;color:#965c00&quot;&gt;유사 문의 후보 조회&lt;/span&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=14;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="classifier">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-20.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e9" value="분류 결과 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="classifier" target="processing_db">
+        <mxCell id="e9" value="분류 결과 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="classifier" target="processing_db">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="40.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e10" value="분류 요청" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="classifier" target="llm_classify">
+        <mxCell id="e10" value="분류 요청" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="classifier" target="llm_classify">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-20.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e11" value="분류 응답" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="llm_classify" target="classifier">
+        <mxCell id="e11" value="분류 응답" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="llm_classify" target="classifier">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="40.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e12" value="처리 대상&lt;br&gt;문의" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="original_db" target="classifier">
+        <mxCell id="e12" value="문의 원문&lt;br&gt;조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="original_db" target="classifier">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="35" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e13" value="문의·승인 답변&lt;br&gt;조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.26;exitY=1;exitDx=0;exitDy=0;entryX=0.26;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="reply_daemon">
+        <mxCell id="e13" value="유사 문의·승인 답변&lt;br&gt;조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.26;exitY=1;exitDx=0;exitDy=0;entryX=0.26;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="reply_daemon">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="-50" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e14" value="초안·참고 ID&lt;br&gt;저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.74;exitY=0;exitDx=0;exitDy=0;entryX=0.74;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="reply_daemon" target="processing_db">
+        <mxCell id="e14" value="초안·참고 ID&lt;br&gt;저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.74;exitY=0;exitDx=0;exitDy=0;entryX=0.74;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="reply_daemon" target="processing_db">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="50" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e15" value="답변 생성 요청" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="reply_daemon" target="llm_reply">
+        <mxCell id="e15" value="답변 생성 요청" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="reply_daemon" target="llm_reply">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-40.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e16" value="초안 반환" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.8;exitDx=0;exitDy=0;entryX=1;entryY=0.8;entryDx=0;entryDy=0;" edge="1" parent="1" source="llm_reply" target="reply_daemon">
+        <mxCell id="e16" value="초안 반환" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.8;exitDx=0;exitDy=0;entryX=1;entryY=0.8;entryDx=0;entryDy=0;" edge="1" parent="1" source="llm_reply" target="reply_daemon">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="30.0" as="offset" />
           </mxGeometry>
@@ -308,7 +308,7 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram id="chapter-03" name="03 · AI 분류안 생성과 저장">
+  <diagram id="chapter-03" name="03 · 분류 제안·처리 DB 저장">
     <mxGraphModel dx="1440" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1440" pageHeight="900" math="0" shadow="0">
       <root>
         <mxCell id="0" />
@@ -322,7 +322,7 @@
         <mxCell id="collector" value="&lt;b&gt;문의 수집 기능&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;CS 문의 수집&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#f3f7f4;strokeColor=#9db5a6;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="625" y="130" width="190" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="original_db" value="&lt;table width=&quot;100%&quot; height=&quot;100%&quot; cellspacing=&quot;0&quot; cellpadding=&quot;0&quot;&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td align=&quot;right&quot;&gt;&lt;span style=&quot;border:1px solid #188251;background-color:#f3faf6;border-radius:6px;padding:3px 6px;color:#18784c;font-size:12px;font-weight:bold&quot;&gt;▤ DB&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;b&gt;문의 원본 DB&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;span style=&quot;font-size:12px;color:#40584a&quot;&gt;수집된 원문&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#e2f4e9;strokeColor=#188251;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
+        <mxCell id="original_db" value="&lt;table width=&quot;100%&quot; height=&quot;100%&quot; cellspacing=&quot;0&quot; cellpadding=&quot;0&quot;&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td align=&quot;right&quot;&gt;&lt;span style=&quot;border:1px solid #188251;background-color:#f3faf6;border-radius:6px;padding:3px 6px;color:#18784c;font-size:12px;font-weight:bold&quot;&gt;▤ DB&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;b&gt;문의 원본 DB&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;span style=&quot;font-size:12px;color:#40584a&quot;&gt;수집된 원문&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#e2f4e9;strokeColor=#188251;strokeWidth=3;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="915" y="130" width="190" height="100" as="geometry" />
         </mxCell>
         <mxCell id="operator" value="&lt;b&gt;운영자&lt;/b&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#fff5d9;strokeColor=#c69a37;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
@@ -331,13 +331,13 @@
         <mxCell id="cs_tool" value="&lt;b&gt;CS 운영 도구&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;분류 · 답변 검수&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#f3f7f4;strokeColor=#9db5a6;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="335" y="420" width="190" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="processing_db" value="&lt;table width=&quot;100%&quot; height=&quot;100%&quot; cellspacing=&quot;0&quot; cellpadding=&quot;0&quot;&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td align=&quot;right&quot;&gt;&lt;span style=&quot;border:1px solid #188251;background-color:#f3faf6;border-radius:6px;padding:3px 6px;color:#18784c;font-size:12px;font-weight:bold&quot;&gt;▤ DB&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;b&gt;문의 처리 DB&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;span style=&quot;font-size:12px;color:#40584a&quot;&gt;분류 · 검수 · 벡터&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#e2f4e9;strokeColor=#188251;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
+        <mxCell id="processing_db" value="&lt;table width=&quot;100%&quot; height=&quot;100%&quot; cellspacing=&quot;0&quot; cellpadding=&quot;0&quot;&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td align=&quot;right&quot;&gt;&lt;span style=&quot;border:1px solid #188251;background-color:#f3faf6;border-radius:6px;padding:3px 6px;color:#18784c;font-size:12px;font-weight:bold&quot;&gt;▤ DB&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;b&gt;문의 처리 DB&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;span style=&quot;font-size:12px;color:#40584a&quot;&gt;분류 · 검수 · 벡터&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#e2f4e9;strokeColor=#188251;strokeWidth=3;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="625" y="420" width="190" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="classifier" value="&lt;b&gt;분류 데몬&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;1차 분류&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#fff7e5;strokeColor=#b67a08;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
+        <mxCell id="classifier" value="&lt;b&gt;분류 데몬&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;1차 분류&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#fff7e5;strokeColor=#b67a08;strokeWidth=3;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="915" y="420" width="190" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="llm_classify" value="&lt;b&gt;LLM API&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;분류&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#eee8fb;strokeColor=#7954c7;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
+        <mxCell id="llm_classify" value="&lt;b&gt;LLM API&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;분류&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#eee8fb;strokeColor=#7954c7;strokeWidth=3;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="1205" y="420" width="190" height="100" as="geometry" />
         </mxCell>
         <mxCell id="reply_daemon" value="&lt;b&gt;답변 생성 데몬&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;유사 답변 · 지침 활용&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#fff7e5;strokeColor=#b67a08;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
@@ -346,82 +346,82 @@
         <mxCell id="llm_reply" value="&lt;b&gt;LLM API&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;답변 생성&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#eee8fb;strokeColor=#7954c7;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="915" y="700" width="190" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="e1" value="문의 등록" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="customer" target="cs">
+        <mxCell id="e1" value="문의 등록" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="customer" target="cs">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e2" value="문의 가져오기" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="collector" target="cs">
+        <mxCell id="e2" value="문의 가져오기" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="collector" target="cs">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e3" value="원문 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="collector" target="original_db">
+        <mxCell id="e3" value="원문 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="collector" target="original_db">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e4" value="확정 답변&lt;br&gt;전달" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.16;exitY=0;exitDx=0;exitDy=0;entryX=0.16;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="cs">
+        <mxCell id="e4" value="확정 답변&lt;br&gt;전달" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.16;exitY=0;exitDx=0;exitDy=0;entryX=0.16;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="cs">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="45" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e5" value="문의 검수" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="operator" target="cs_tool">
+        <mxCell id="e5" value="문의 검수" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="operator" target="cs_tool">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e6" value="검수 결과 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="processing_db">
+        <mxCell id="e6" value="검수 결과 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="processing_db">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-20.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e7" value="제안 · 초안 조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="cs_tool">
+        <mxCell id="e7" value="제안 · 초안 조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="cs_tool">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="40.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e8" value="③ 대기 문의·사례" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="classifier">
+        <mxCell id="e8" value="&lt;span style=&quot;font-size:23px;font-weight:bold;color:#b46100&quot;&gt;③&lt;/span&gt; &lt;span style=&quot;font-size:14px;font-weight:bold;color:#965c00&quot;&gt;대기 작업 조회&lt;/span&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=14;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="classifier">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-20.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e9" value="③ 분류 결과 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="classifier" target="processing_db">
+        <mxCell id="e9" value="&lt;span style=&quot;font-size:23px;font-weight:bold;color:#b46100&quot;&gt;③&lt;/span&gt; &lt;span style=&quot;font-size:14px;font-weight:bold;color:#965c00&quot;&gt;분류안 저장&lt;/span&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=14;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="classifier" target="processing_db">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="40.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e10" value="③ 분류 요청" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="classifier" target="llm_classify">
+        <mxCell id="e10" value="&lt;span style=&quot;font-size:23px;font-weight:bold;color:#b46100&quot;&gt;③&lt;/span&gt; &lt;span style=&quot;font-size:14px;font-weight:bold;color:#965c00&quot;&gt;분류 요청&lt;/span&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=14;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="classifier" target="llm_classify">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-20.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e11" value="③ 분류 응답" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="llm_classify" target="classifier">
+        <mxCell id="e11" value="&lt;span style=&quot;font-size:23px;font-weight:bold;color:#b46100&quot;&gt;③&lt;/span&gt; &lt;span style=&quot;font-size:14px;font-weight:bold;color:#965c00&quot;&gt;분류 응답&lt;/span&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=14;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="llm_classify" target="classifier">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="40.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e12" value="③ 처리 대상&lt;br&gt;문의" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="original_db" target="classifier">
+        <mxCell id="e12" value="&lt;span style=&quot;font-size:23px;font-weight:bold;color:#b46100&quot;&gt;③&lt;/span&gt; &lt;span style=&quot;font-size:14px;font-weight:bold;color:#965c00&quot;&gt;문의 원문&lt;br&gt;조회&lt;/span&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=14;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="original_db" target="classifier">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="35" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e13" value="문의·승인 답변&lt;br&gt;조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.26;exitY=1;exitDx=0;exitDy=0;entryX=0.26;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="reply_daemon">
+        <mxCell id="e13" value="유사 문의·승인 답변&lt;br&gt;조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.26;exitY=1;exitDx=0;exitDy=0;entryX=0.26;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="reply_daemon">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="-50" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e14" value="초안·참고 ID&lt;br&gt;저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.74;exitY=0;exitDx=0;exitDy=0;entryX=0.74;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="reply_daemon" target="processing_db">
+        <mxCell id="e14" value="초안·참고 ID&lt;br&gt;저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.74;exitY=0;exitDx=0;exitDy=0;entryX=0.74;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="reply_daemon" target="processing_db">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="50" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e15" value="답변 생성 요청" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="reply_daemon" target="llm_reply">
+        <mxCell id="e15" value="답변 생성 요청" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="reply_daemon" target="llm_reply">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-40.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e16" value="초안 반환" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.8;exitDx=0;exitDy=0;entryX=1;entryY=0.8;entryDx=0;entryDy=0;" edge="1" parent="1" source="llm_reply" target="reply_daemon">
+        <mxCell id="e16" value="초안 반환" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.8;exitDx=0;exitDy=0;entryX=1;entryY=0.8;entryDx=0;entryDy=0;" edge="1" parent="1" source="llm_reply" target="reply_daemon">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="30.0" as="offset" />
           </mxGeometry>
@@ -462,7 +462,7 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram id="chapter-04" name="04 · 사람의 분류 검수와 저장">
+  <diagram id="chapter-04" name="04 · 분류 검수·확정 저장">
     <mxGraphModel dx="1440" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1440" pageHeight="900" math="0" shadow="0">
       <root>
         <mxCell id="0" />
@@ -479,13 +479,13 @@
         <mxCell id="original_db" value="&lt;table width=&quot;100%&quot; height=&quot;100%&quot; cellspacing=&quot;0&quot; cellpadding=&quot;0&quot;&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td align=&quot;right&quot;&gt;&lt;span style=&quot;border:1px solid #188251;background-color:#f3faf6;border-radius:6px;padding:3px 6px;color:#18784c;font-size:12px;font-weight:bold&quot;&gt;▤ DB&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;b&gt;문의 원본 DB&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;span style=&quot;font-size:12px;color:#40584a&quot;&gt;수집된 원문&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#e2f4e9;strokeColor=#188251;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="915" y="130" width="190" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="operator" value="&lt;b&gt;운영자&lt;/b&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#fff5d9;strokeColor=#c69a37;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
+        <mxCell id="operator" value="&lt;b&gt;운영자&lt;/b&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#fff5d9;strokeColor=#c69a37;strokeWidth=3;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="45" y="420" width="190" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="cs_tool" value="&lt;b&gt;CS 운영 도구&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;분류 · 답변 검수&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#f3f7f4;strokeColor=#9db5a6;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
+        <mxCell id="cs_tool" value="&lt;b&gt;CS 운영 도구&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;분류 · 답변 검수&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#f3f7f4;strokeColor=#9db5a6;strokeWidth=3;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="335" y="420" width="190" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="processing_db" value="&lt;table width=&quot;100%&quot; height=&quot;100%&quot; cellspacing=&quot;0&quot; cellpadding=&quot;0&quot;&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td align=&quot;right&quot;&gt;&lt;span style=&quot;border:1px solid #188251;background-color:#f3faf6;border-radius:6px;padding:3px 6px;color:#18784c;font-size:12px;font-weight:bold&quot;&gt;▤ DB&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;b&gt;문의 처리 DB&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;span style=&quot;font-size:12px;color:#40584a&quot;&gt;분류 · 검수 · 벡터&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#e2f4e9;strokeColor=#188251;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
+        <mxCell id="processing_db" value="&lt;table width=&quot;100%&quot; height=&quot;100%&quot; cellspacing=&quot;0&quot; cellpadding=&quot;0&quot;&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td align=&quot;right&quot;&gt;&lt;span style=&quot;border:1px solid #188251;background-color:#f3faf6;border-radius:6px;padding:3px 6px;color:#18784c;font-size:12px;font-weight:bold&quot;&gt;▤ DB&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;b&gt;문의 처리 DB&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;span style=&quot;font-size:12px;color:#40584a&quot;&gt;분류 · 검수 · 벡터&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#e2f4e9;strokeColor=#188251;strokeWidth=3;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="625" y="420" width="190" height="100" as="geometry" />
         </mxCell>
         <mxCell id="classifier" value="&lt;b&gt;분류 데몬&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;1차 분류&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#fff7e5;strokeColor=#b67a08;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
@@ -500,82 +500,82 @@
         <mxCell id="llm_reply" value="&lt;b&gt;LLM API&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;답변 생성&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#eee8fb;strokeColor=#7954c7;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="915" y="700" width="190" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="e1" value="문의 등록" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="customer" target="cs">
+        <mxCell id="e1" value="문의 등록" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="customer" target="cs">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e2" value="문의 가져오기" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="collector" target="cs">
+        <mxCell id="e2" value="문의 가져오기" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="collector" target="cs">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e3" value="원문 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="collector" target="original_db">
+        <mxCell id="e3" value="원문 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="collector" target="original_db">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e4" value="확정 답변&lt;br&gt;전달" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.16;exitY=0;exitDx=0;exitDy=0;entryX=0.16;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="cs">
+        <mxCell id="e4" value="확정 답변&lt;br&gt;전달" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.16;exitY=0;exitDx=0;exitDy=0;entryX=0.16;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="cs">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="45" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e5" value="④ 문의 검수" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="operator" target="cs_tool">
+        <mxCell id="e5" value="&lt;span style=&quot;font-size:23px;font-weight:bold;color:#b46100&quot;&gt;④&lt;/span&gt; &lt;span style=&quot;font-size:14px;font-weight:bold;color:#965c00&quot;&gt;분류 검수&lt;/span&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=14;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="operator" target="cs_tool">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e6" value="④ 검수 결과 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="processing_db">
+        <mxCell id="e6" value="&lt;span style=&quot;font-size:23px;font-weight:bold;color:#b46100&quot;&gt;④&lt;/span&gt; &lt;span style=&quot;font-size:14px;font-weight:bold;color:#965c00&quot;&gt;확정 분류 저장&lt;/span&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=14;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="processing_db">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-20.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e7" value="④ 제안 · 초안 조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="cs_tool">
+        <mxCell id="e7" value="&lt;span style=&quot;font-size:23px;font-weight:bold;color:#b46100&quot;&gt;④&lt;/span&gt; &lt;span style=&quot;font-size:14px;font-weight:bold;color:#965c00&quot;&gt;미검수 제안 조회&lt;/span&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=14;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="cs_tool">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="40.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e8" value="대기 문의·사례" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="classifier">
+        <mxCell id="e8" value="대기 문의·사례" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="classifier">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-20.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e9" value="분류 결과 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="classifier" target="processing_db">
+        <mxCell id="e9" value="분류 결과 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="classifier" target="processing_db">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="40.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e10" value="분류 요청" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="classifier" target="llm_classify">
+        <mxCell id="e10" value="분류 요청" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="classifier" target="llm_classify">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-20.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e11" value="분류 응답" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="llm_classify" target="classifier">
+        <mxCell id="e11" value="분류 응답" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="llm_classify" target="classifier">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="40.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e12" value="처리 대상&lt;br&gt;문의" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="original_db" target="classifier">
+        <mxCell id="e12" value="문의 원문&lt;br&gt;조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="original_db" target="classifier">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="35" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e13" value="문의·승인 답변&lt;br&gt;조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.26;exitY=1;exitDx=0;exitDy=0;entryX=0.26;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="reply_daemon">
+        <mxCell id="e13" value="유사 문의·승인 답변&lt;br&gt;조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.26;exitY=1;exitDx=0;exitDy=0;entryX=0.26;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="reply_daemon">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="-50" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e14" value="초안·참고 ID&lt;br&gt;저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.74;exitY=0;exitDx=0;exitDy=0;entryX=0.74;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="reply_daemon" target="processing_db">
+        <mxCell id="e14" value="초안·참고 ID&lt;br&gt;저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.74;exitY=0;exitDx=0;exitDy=0;entryX=0.74;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="reply_daemon" target="processing_db">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="50" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e15" value="답변 생성 요청" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="reply_daemon" target="llm_reply">
+        <mxCell id="e15" value="답변 생성 요청" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="reply_daemon" target="llm_reply">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-40.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e16" value="초안 반환" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.8;exitDx=0;exitDy=0;entryX=1;entryY=0.8;entryDx=0;entryDy=0;" edge="1" parent="1" source="llm_reply" target="reply_daemon">
+        <mxCell id="e16" value="초안 반환" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.8;exitDx=0;exitDy=0;entryX=1;entryY=0.8;entryDx=0;entryDy=0;" edge="1" parent="1" source="llm_reply" target="reply_daemon">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="30.0" as="offset" />
           </mxGeometry>
@@ -616,7 +616,7 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram id="chapter-05" name="05 · 답변 초안 생성과 저장">
+  <diagram id="chapter-05" name="05 · 답변 초안·처리 DB 저장">
     <mxGraphModel dx="1440" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1440" pageHeight="900" math="0" shadow="0">
       <root>
         <mxCell id="0" />
@@ -639,7 +639,7 @@
         <mxCell id="cs_tool" value="&lt;b&gt;CS 운영 도구&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;분류 · 답변 검수&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#f3f7f4;strokeColor=#9db5a6;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="335" y="420" width="190" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="processing_db" value="&lt;table width=&quot;100%&quot; height=&quot;100%&quot; cellspacing=&quot;0&quot; cellpadding=&quot;0&quot;&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td align=&quot;right&quot;&gt;&lt;span style=&quot;border:1px solid #188251;background-color:#f3faf6;border-radius:6px;padding:3px 6px;color:#18784c;font-size:12px;font-weight:bold&quot;&gt;▤ DB&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;b&gt;문의 처리 DB&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;span style=&quot;font-size:12px;color:#40584a&quot;&gt;분류 · 검수 · 벡터&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#e2f4e9;strokeColor=#188251;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
+        <mxCell id="processing_db" value="&lt;table width=&quot;100%&quot; height=&quot;100%&quot; cellspacing=&quot;0&quot; cellpadding=&quot;0&quot;&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td align=&quot;right&quot;&gt;&lt;span style=&quot;border:1px solid #188251;background-color:#f3faf6;border-radius:6px;padding:3px 6px;color:#18784c;font-size:12px;font-weight:bold&quot;&gt;▤ DB&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;b&gt;문의 처리 DB&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;span style=&quot;font-size:12px;color:#40584a&quot;&gt;분류 · 검수 · 벡터&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#e2f4e9;strokeColor=#188251;strokeWidth=3;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="625" y="420" width="190" height="100" as="geometry" />
         </mxCell>
         <mxCell id="classifier" value="&lt;b&gt;분류 데몬&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;1차 분류&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#fff7e5;strokeColor=#b67a08;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
@@ -648,88 +648,88 @@
         <mxCell id="llm_classify" value="&lt;b&gt;LLM API&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;분류&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#eee8fb;strokeColor=#7954c7;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="1205" y="420" width="190" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="reply_daemon" value="&lt;b&gt;답변 생성 데몬&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;유사 답변 · 지침 활용&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#fff7e5;strokeColor=#b67a08;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
+        <mxCell id="reply_daemon" value="&lt;b&gt;답변 생성 데몬&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;유사 답변 · 지침 활용&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#fff7e5;strokeColor=#b67a08;strokeWidth=3;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="625" y="700" width="190" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="llm_reply" value="&lt;b&gt;LLM API&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;답변 생성&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#eee8fb;strokeColor=#7954c7;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
+        <mxCell id="llm_reply" value="&lt;b&gt;LLM API&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;답변 생성&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#eee8fb;strokeColor=#7954c7;strokeWidth=3;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="915" y="700" width="190" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="e1" value="문의 등록" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="customer" target="cs">
+        <mxCell id="e1" value="문의 등록" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="customer" target="cs">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e2" value="문의 가져오기" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="collector" target="cs">
+        <mxCell id="e2" value="문의 가져오기" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="collector" target="cs">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e3" value="원문 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="collector" target="original_db">
+        <mxCell id="e3" value="원문 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="collector" target="original_db">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e4" value="확정 답변&lt;br&gt;전달" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.16;exitY=0;exitDx=0;exitDy=0;entryX=0.16;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="cs">
+        <mxCell id="e4" value="확정 답변&lt;br&gt;전달" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.16;exitY=0;exitDx=0;exitDy=0;entryX=0.16;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="cs">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="45" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e5" value="문의 검수" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="operator" target="cs_tool">
+        <mxCell id="e5" value="문의 검수" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="operator" target="cs_tool">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e6" value="검수 결과 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="processing_db">
+        <mxCell id="e6" value="검수 결과 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="processing_db">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-20.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e7" value="제안 · 초안 조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="cs_tool">
+        <mxCell id="e7" value="제안 · 초안 조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="cs_tool">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="40.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e8" value="대기 문의·사례" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="classifier">
+        <mxCell id="e8" value="대기 문의·사례" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="classifier">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-20.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e9" value="분류 결과 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="classifier" target="processing_db">
+        <mxCell id="e9" value="분류 결과 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="classifier" target="processing_db">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="40.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e10" value="분류 요청" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="classifier" target="llm_classify">
+        <mxCell id="e10" value="분류 요청" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="classifier" target="llm_classify">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-20.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e11" value="분류 응답" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="llm_classify" target="classifier">
+        <mxCell id="e11" value="분류 응답" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="llm_classify" target="classifier">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="40.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e12" value="처리 대상&lt;br&gt;문의" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="original_db" target="classifier">
+        <mxCell id="e12" value="문의 원문&lt;br&gt;조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="original_db" target="classifier">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="35" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e13" value="⑤ 문의·승인 답변&lt;br&gt;조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.26;exitY=1;exitDx=0;exitDy=0;entryX=0.26;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="reply_daemon">
+        <mxCell id="e13" value="&lt;span style=&quot;font-size:23px;font-weight:bold;color:#b46100&quot;&gt;⑤&lt;/span&gt; &lt;span style=&quot;font-size:14px;font-weight:bold;color:#965c00&quot;&gt;유사 문의·승인 답변&lt;br&gt;조회&lt;/span&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=14;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.26;exitY=1;exitDx=0;exitDy=0;entryX=0.26;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="reply_daemon">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="-50" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e14" value="⑤ 초안·참고 ID&lt;br&gt;저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.74;exitY=0;exitDx=0;exitDy=0;entryX=0.74;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="reply_daemon" target="processing_db">
+        <mxCell id="e14" value="&lt;span style=&quot;font-size:23px;font-weight:bold;color:#b46100&quot;&gt;⑤&lt;/span&gt; &lt;span style=&quot;font-size:14px;font-weight:bold;color:#965c00&quot;&gt;초안·참고 ID&lt;br&gt;저장&lt;/span&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=14;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.74;exitY=0;exitDx=0;exitDy=0;entryX=0.74;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="reply_daemon" target="processing_db">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="50" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e15" value="⑤ 답변 생성 요청" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="reply_daemon" target="llm_reply">
+        <mxCell id="e15" value="&lt;span style=&quot;font-size:23px;font-weight:bold;color:#b46100&quot;&gt;⑤&lt;/span&gt; &lt;span style=&quot;font-size:14px;font-weight:bold;color:#965c00&quot;&gt;생성 요청&lt;/span&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=14;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="reply_daemon" target="llm_reply">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-40.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e16" value="⑤ 초안 반환" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.8;exitDx=0;exitDy=0;entryX=1;entryY=0.8;entryDx=0;entryDy=0;" edge="1" parent="1" source="llm_reply" target="reply_daemon">
+        <mxCell id="e16" value="&lt;span style=&quot;font-size:23px;font-weight:bold;color:#b46100&quot;&gt;⑤&lt;/span&gt; &lt;span style=&quot;font-size:14px;font-weight:bold;color:#965c00&quot;&gt;초안 반환&lt;/span&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=14;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.8;exitDx=0;exitDy=0;entryX=1;entryY=0.8;entryDx=0;entryDy=0;" edge="1" parent="1" source="llm_reply" target="reply_daemon">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="30.0" as="offset" />
           </mxGeometry>
@@ -770,7 +770,7 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram id="chapter-06" name="06 · 답변 검수와 전달">
+  <diagram id="chapter-06" name="06 · 답변 검수·확정 전달">
     <mxGraphModel dx="1440" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1440" pageHeight="900" math="0" shadow="0">
       <root>
         <mxCell id="0" />
@@ -778,7 +778,7 @@
         <mxCell id="customer" value="&lt;b&gt;고객&lt;/b&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#fff5d9;strokeColor=#c69a37;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="45" y="130" width="190" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="cs" value="&lt;b&gt;CS 서비스&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;문의 접수 · 답변 전달&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#f3f7f4;strokeColor=#9db5a6;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
+        <mxCell id="cs" value="&lt;b&gt;CS 서비스&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;문의 접수 · 답변 전달&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#f3f7f4;strokeColor=#9db5a6;strokeWidth=3;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="335" y="130" width="190" height="100" as="geometry" />
         </mxCell>
         <mxCell id="collector" value="&lt;b&gt;문의 수집 기능&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;CS 문의 수집&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#f3f7f4;strokeColor=#9db5a6;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
@@ -787,13 +787,13 @@
         <mxCell id="original_db" value="&lt;table width=&quot;100%&quot; height=&quot;100%&quot; cellspacing=&quot;0&quot; cellpadding=&quot;0&quot;&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td align=&quot;right&quot;&gt;&lt;span style=&quot;border:1px solid #188251;background-color:#f3faf6;border-radius:6px;padding:3px 6px;color:#18784c;font-size:12px;font-weight:bold&quot;&gt;▤ DB&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;b&gt;문의 원본 DB&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;span style=&quot;font-size:12px;color:#40584a&quot;&gt;수집된 원문&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#e2f4e9;strokeColor=#188251;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="915" y="130" width="190" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="operator" value="&lt;b&gt;운영자&lt;/b&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#fff5d9;strokeColor=#c69a37;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
+        <mxCell id="operator" value="&lt;b&gt;운영자&lt;/b&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#fff5d9;strokeColor=#c69a37;strokeWidth=3;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="45" y="420" width="190" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="cs_tool" value="&lt;b&gt;CS 운영 도구&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;분류 · 답변 검수&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#f3f7f4;strokeColor=#9db5a6;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
+        <mxCell id="cs_tool" value="&lt;b&gt;CS 운영 도구&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;분류 · 답변 검수&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#f3f7f4;strokeColor=#9db5a6;strokeWidth=3;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="335" y="420" width="190" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="processing_db" value="&lt;table width=&quot;100%&quot; height=&quot;100%&quot; cellspacing=&quot;0&quot; cellpadding=&quot;0&quot;&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td align=&quot;right&quot;&gt;&lt;span style=&quot;border:1px solid #188251;background-color:#f3faf6;border-radius:6px;padding:3px 6px;color:#18784c;font-size:12px;font-weight:bold&quot;&gt;▤ DB&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;b&gt;문의 처리 DB&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;span style=&quot;font-size:12px;color:#40584a&quot;&gt;분류 · 검수 · 벡터&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#e2f4e9;strokeColor=#188251;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
+        <mxCell id="processing_db" value="&lt;table width=&quot;100%&quot; height=&quot;100%&quot; cellspacing=&quot;0&quot; cellpadding=&quot;0&quot;&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td align=&quot;right&quot;&gt;&lt;span style=&quot;border:1px solid #188251;background-color:#f3faf6;border-radius:6px;padding:3px 6px;color:#18784c;font-size:12px;font-weight:bold&quot;&gt;▤ DB&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;b&gt;문의 처리 DB&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;span style=&quot;font-size:12px;color:#40584a&quot;&gt;분류 · 검수 · 벡터&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#e2f4e9;strokeColor=#188251;strokeWidth=3;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="625" y="420" width="190" height="100" as="geometry" />
         </mxCell>
         <mxCell id="classifier" value="&lt;b&gt;분류 데몬&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;1차 분류&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#fff7e5;strokeColor=#b67a08;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
@@ -808,82 +808,82 @@
         <mxCell id="llm_reply" value="&lt;b&gt;LLM API&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;답변 생성&lt;/span&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#eee8fb;strokeColor=#7954c7;strokeWidth=2;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" vertex="1" parent="1">
           <mxGeometry x="915" y="700" width="190" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="e1" value="문의 등록" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="customer" target="cs">
+        <mxCell id="e1" value="문의 등록" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="customer" target="cs">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e2" value="문의 가져오기" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="collector" target="cs">
+        <mxCell id="e2" value="문의 가져오기" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="collector" target="cs">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e3" value="원문 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="collector" target="original_db">
+        <mxCell id="e3" value="원문 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="collector" target="original_db">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e4" value="⑥ 확정 답변&lt;br&gt;전달" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.16;exitY=0;exitDx=0;exitDy=0;entryX=0.16;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="cs">
+        <mxCell id="e4" value="&lt;span style=&quot;font-size:23px;font-weight:bold;color:#b46100&quot;&gt;⑥&lt;/span&gt; &lt;span style=&quot;font-size:14px;font-weight:bold;color:#965c00&quot;&gt;확정 답변&lt;br&gt;전달&lt;/span&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=14;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.16;exitY=0;exitDx=0;exitDy=0;entryX=0.16;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="cs">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="45" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e5" value="⑥ 문의 검수" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="operator" target="cs_tool">
+        <mxCell id="e5" value="&lt;span style=&quot;font-size:23px;font-weight:bold;color:#b46100&quot;&gt;⑥&lt;/span&gt; &lt;span style=&quot;font-size:14px;font-weight:bold;color:#965c00&quot;&gt;초안 검수&lt;/span&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=14;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="operator" target="cs_tool">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e6" value="⑥ 검수 결과 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="processing_db">
+        <mxCell id="e6" value="&lt;span style=&quot;font-size:23px;font-weight:bold;color:#b46100&quot;&gt;⑥&lt;/span&gt; &lt;span style=&quot;font-size:14px;font-weight:bold;color:#965c00&quot;&gt;검수 결과 저장&lt;/span&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=14;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="processing_db">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-20.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e7" value="제안 · 초안 조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="cs_tool">
+        <mxCell id="e7" value="제안 · 초안 조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="cs_tool">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="40.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e8" value="대기 문의·사례" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="classifier">
+        <mxCell id="e8" value="대기 문의·사례" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="classifier">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-20.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e9" value="분류 결과 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="classifier" target="processing_db">
+        <mxCell id="e9" value="분류 결과 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="classifier" target="processing_db">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="40.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e10" value="분류 요청" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="classifier" target="llm_classify">
+        <mxCell id="e10" value="분류 요청" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="classifier" target="llm_classify">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-20.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e11" value="분류 응답" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="llm_classify" target="classifier">
+        <mxCell id="e11" value="분류 응답" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="llm_classify" target="classifier">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="40.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e12" value="처리 대상&lt;br&gt;문의" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="original_db" target="classifier">
+        <mxCell id="e12" value="문의 원문&lt;br&gt;조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="original_db" target="classifier">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="35" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e13" value="문의·승인 답변&lt;br&gt;조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.26;exitY=1;exitDx=0;exitDy=0;entryX=0.26;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="reply_daemon">
+        <mxCell id="e13" value="유사 문의·승인 답변&lt;br&gt;조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.26;exitY=1;exitDx=0;exitDy=0;entryX=0.26;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="reply_daemon">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="-50" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e14" value="초안·참고 ID&lt;br&gt;저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.74;exitY=0;exitDx=0;exitDy=0;entryX=0.74;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="reply_daemon" target="processing_db">
+        <mxCell id="e14" value="초안·참고 ID&lt;br&gt;저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.74;exitY=0;exitDx=0;exitDy=0;entryX=0.74;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="reply_daemon" target="processing_db">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="50" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e15" value="답변 생성 요청" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="reply_daemon" target="llm_reply">
+        <mxCell id="e15" value="답변 생성 요청" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="reply_daemon" target="llm_reply">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-40.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e16" value="초안 반환" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.8;exitDx=0;exitDy=0;entryX=1;entryY=0.8;entryDx=0;entryDy=0;" edge="1" parent="1" source="llm_reply" target="reply_daemon">
+        <mxCell id="e16" value="초안 반환" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#cbd3ce;strokeWidth=1.3;endArrow=classic;endFill=0;fontColor=#aeb8b2;fontFamily=Helvetica;fontSize=12;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0;exitY=0.8;exitDx=0;exitDy=0;entryX=1;entryY=0.8;entryDx=0;entryDy=0;" edge="1" parent="1" source="llm_reply" target="reply_daemon">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="30.0" as="offset" />
           </mxGeometry>

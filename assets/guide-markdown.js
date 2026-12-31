@@ -79,6 +79,29 @@ function markdownParagraphs(source) {
     .map(part => part.split('\n').map(line => line.trim()).join(' '));
 }
 
+function markdownBlocks(source) {
+  const parts = source.replace(/```[\s\S]*?```/g, '').split(/\n\s*\n/).map(part => part.trim()).filter(Boolean);
+  return parts.filter(part => !/^```/.test(part) && !/^#{1,6} /.test(part)).map(part => {
+    const rows = part.split('\n').map(line => line.trim());
+    const divider = rows[1] || '';
+    const isTable = rows.length > 1 && /^\|?\s*:?-{3,}:?\s*(?:\|\s*:?-{3,}:?\s*)+\|?$/.test(divider);
+    if (!isTable) return {type: 'paragraph', text: rows.join(' ')};
+    const cells = line => {
+      const trimmed = line.replace(/^\s*\|/, '').replace(/\|\s*$/, '');
+      const result = [];
+      let cell = '';
+      let escaped = false;
+      for (const character of trimmed) {
+        if (character === '|' && !escaped) { result.push(cell.trim()); cell = ''; }
+        else { cell += character; escaped = character === '\\' && !escaped; if (character !== '\\') escaped = false; }
+      }
+      result.push(cell.trim());
+      return result;
+    };
+    return {type: 'table', headers: cells(rows[0]), rows: rows.slice(2).map(cells)};
+  });
+}
+
 function markdownBullets(source) {
   const items = [];
   for (const line of source.split('\n')) {
@@ -209,7 +232,7 @@ function parseChapter(source) {
     practiceItems, understandingItems, cards, errors};
 }
 
-return {parseGuideFrontMatter, parseGuideOutline, parseChapter, markdownParagraphs, markdownBullets, markdownFences};
+return {parseGuideFrontMatter, parseGuideOutline, parseChapter, markdownParagraphs, markdownBlocks, markdownBullets, markdownFences};
 })();
 
 if (typeof module !== 'undefined' && module.exports) module.exports = GuideMarkdown;

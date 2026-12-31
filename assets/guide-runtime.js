@@ -1,4 +1,4 @@
-const {parseGuideFrontMatter, parseGuideOutline, parseChapter, markdownParagraphs,
+const {parseGuideFrontMatter, parseGuideOutline, parseChapter, markdownParagraphs, markdownBlocks,
   markdownBullets, markdownFences} = GuideMarkdown;
 
 const $ = selector => document.querySelector(selector);
@@ -106,6 +106,7 @@ function parseChapterMarkdown(source, group, conceptFigure, lessonDiagrams) {
     anchor: metadata.anchor,
     title,
     concept: markdownParagraphs(concept.preamble),
+    conceptBlocks: markdownBlocks(concept.preamble),
     mis: markdownParagraphs(conceptDetails['주의할 점'] || '').map(value => value.replace(/^>\s*/, '')).join(' '),
     learningGoal: practiceItems[0]?.prompt || '',
     task: practiceItems[1]?.prompt || '',
@@ -264,7 +265,7 @@ function render(){
     renderLearningGuide()+(guide.introHtml || '');
  }else{
   const c=chapters[current];
-  const concepts = '<div class="concept-story">'+lessonParagraphs(c.concept)+'</div>'+
+  const concepts = '<div class="concept-story">'+lessonParagraphs(c.conceptBlocks || c.concept)+'</div>'+
     (c.instructionCards ? renderInstructionCards(c.instructionCards) : '')+
     conceptFigures[current]+renderSources(c.sources)+(c.mis?'<div class="mis"><strong>주의할 점</strong>'+esc(c.mis)+'</div>':'');
   const questions = renderLessonGoals('목표', c.understandingGoals)+
@@ -472,9 +473,14 @@ function renderLessonGoals(title, goals, className = '') {
 }
 
 function lessonParagraphs(paragraphs) {
-  return paragraphs.map(paragraph => '<p>'+esc(paragraph)
+  const inline = value => esc(value)
     .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
-    .replace(/`([^`]+)`/g, '<code>$1</code>')+'</p>').join('');
+    .replace(/`([^`]+)`/g, '<code>$1</code>');
+  return paragraphs.map(block => {
+    if (typeof block === 'string') return '<p>'+inline(block)+'</p>';
+    if (block.type === 'table') return '<div class="lesson-table-wrap"><table class="lesson-table"><thead><tr>'+block.headers.map(cell=>'<th scope="col">'+inline(cell)+'</th>').join('')+'</tr></thead><tbody>'+block.rows.map(row=>'<tr>'+block.headers.map((_,index)=>'<td>'+inline(row[index] || '')+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    return '<p>'+inline(block.text)+'</p>';
+  }).join('');
 }
 
 function renderInstructionCards(cards) {

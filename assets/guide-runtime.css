@@ -216,6 +216,11 @@ body:has(.diagram-viewer[open]) { overflow: hidden; }
 .concept-story { font-size: 16px; line-height: 1.85; overflow-wrap: anywhere; word-break: keep-all; }
 .concept-story p { margin: 0 0 12px; }
 .concept-story p:last-child { margin-bottom: 0; }
+.lesson-table-wrap { max-width: 100%; margin: 16px 0; overflow-x: auto; }
+.lesson-table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.6; }
+.lesson-table th, .lesson-table td { padding: 9px 12px; border: 1px solid #d6e1db; text-align: left; vertical-align: top; }
+.lesson-table th { background: #edf6ef; color: #233b34; font-weight: 700; }
+.lesson-table tbody tr:nth-child(even) { background: #f8faf8; }
 
 
 

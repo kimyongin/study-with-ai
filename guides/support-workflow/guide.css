@@ -1,44 +1,12 @@
-.pipeline-map {
-  display: grid;
-  gap: 10px;
-  padding: 18px;
-  border: 1px solid #d8e3dc;
-  border-radius: 14px;
-  background: #f7faf8;
+.support-overview img {
+  display: block;
+  width: 100%;
+  min-width: 920px;
+  height: auto;
+  border: 1px solid #dbe5df;
+  border-radius: 12px;
+  background: #fbfcfb;
 }
-.pipeline-stage {
-  display: grid;
-  grid-template-columns: 112px minmax(0, 1fr);
-  align-items: center;
-  gap: 12px;
-  padding: 12px;
-  border: 1px solid #dfe8e2;
-  border-radius: 11px;
-  background: #fff;
-  opacity: .64;
-}
-.pipeline-stage.is-active {
-  border-color: #c69a37;
-  background: #fffaf0;
-  box-shadow: inset 4px 0 #c28a18;
-  opacity: 1;
-}
-.pipeline-stage-heading { display: flex; align-items: center; gap: 9px; color: #29463a; font-size: 14px; font-weight: 750; line-height: 1.35; }
-.pipeline-stage-number { display: grid; width: 27px; height: 27px; flex: 0 0 27px; place-items: center; border-radius: 50%; background: #789187; color: #fff; font-size: 13px; }
-.is-active .pipeline-stage-number { background: #ad7410; }
-.pipeline-flow { display: flex; align-items: center; justify-content: center; min-width: 0; }
-.pipeline-node { display: grid; min-height: 52px; min-width: 82px; flex: 1 1 110px; place-items: center; padding: 7px 9px; border: 1.5px solid #b7c9be; border-radius: 9px; background: #f1f7f3; color: #263c31; font-size: 13px; font-weight: 700; line-height: 1.35; text-align: center; }
-.pipeline-node.database { border-color: #188251; background: #e0f3e9; }
-.pipeline-node.model { border-color: #7954c7; background: #eee8fb; }
-.pipeline-node.person { border-color: #cba34d; background: #fff5d9; }
-.pipeline-arrow { display: flex; min-width: 64px; flex: 1 1 82px; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: #62776c; text-align: center; }
-.pipeline-arrow-label { max-width: 104px; font-size: 11px; line-height: 1.25; }
-.pipeline-arrow-line { width: 100%; color: #71897b; font-size: 20px; line-height: 1; }
-.pipeline-note { margin: 8px 2px 0; color: #486153; font-size: 12px; line-height: 1.5; }
-@media (max-width: 760px) {
-  .pipeline-stage { grid-template-columns: 1fr; gap: 9px; }
-  .pipeline-stage-heading { font-size: 13px; }
-  .pipeline-flow { flex-wrap: wrap; justify-content: flex-start; gap: 5px; }
-  .pipeline-node { min-width: 96px; flex: 1 1 100px; }
-  .pipeline-arrow { min-width: 45px; flex: 0 1 66px; }
+.support-overview {
+  overflow-x: auto;
 }

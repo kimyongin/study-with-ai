@@ -30,7 +30,7 @@ AI 분류 제안과 사람이 확정한 분류는 별도 기록입니다. 임베
 검수 결과와 코멘트는 먼저 하나의 데이터베이스 트랜잭션으로 보존하고, 임베딩 작업 등록은 같은 트랜잭션 안의 작업 큐/아웃박스 기록 또는 기존의 보장된 전달 방식에 맞춥니다. 외부 임베딩·LLM API 호출을 DB 트랜잭션 안에서 기다리지 않습니다. 데몬은 작업을 원자적으로 점유하고, 모델·원본 버전별 고유 키로 재시도해도 중복 초안이나 벡터가 쌓이지 않도록 합니다.
 
 ```html-figure
-<figure class="guide-figure support-overview"><h3>전체 구성에서 저장과 조회가 일어나는 위치</h3><img src="./support-workflow/overview.svg" alt="고객 문의가 CS 서비스와 수집 기능을 거쳐 문의 원본 DB에 저장되고, 분류 데몬과 답변 생성 데몬이 LLM API 및 문의 처리 DB를 사용하며, 운영자가 CS 운영 도구에서 결과를 검수해 확정 답변을 CS 서비스에 전달하는 전체 시스템 구성"><figcaption>두 DB가 각 처리 주체와 주고받는 데이터를 확인합니다. 화살표는 데이터 전달과 API 호출 방향을 나타냅니다. 두 DB가 저장·조회에 쓰이는 곳을 살펴봅니다.</figcaption></figure>
+<figure class="guide-figure support-overview"><h3>전체 구성에서 저장과 조회가 일어나는 위치</h3><img src="./support-workflow/overview-02.svg" alt="고객 문의가 CS 서비스와 수집 기능을 거쳐 문의 원본 DB에 저장되고, 분류 데몬과 답변 생성 데몬이 LLM API 및 문의 처리 DB를 사용하며, 운영자가 CS 운영 도구에서 결과를 검수해 확정 답변을 CS 서비스에 전달하는 전체 시스템 구성"><figcaption>두 DB가 각 처리 주체와 주고받는 데이터를 확인합니다. 화살표는 데이터 전달과 API 호출 방향을 나타냅니다. 두 DB가 저장·조회에 쓰이는 곳을 살펴봅니다. 주황색 번호가 붙은 화살표가 이 장에서 다루는 구간입니다. <a href="./support-workflow/overview.drawio" download>draw.io 원본 (장별 페이지)</a></figcaption></figure>
 ```
 
 ## 실습하기

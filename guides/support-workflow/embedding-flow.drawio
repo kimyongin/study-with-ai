@@ -22,7 +22,7 @@
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e2" value="임베딩 요청" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.35;exitDx=0;exitDy=0;entryX=0;entryY=0.35;entryDx=0;entryDy=0;" edge="1" parent="1" source="embedding_job" target="embedding_api">
+        <mxCell id="e2" value="③ 임베딩 요청" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.35;exitDx=0;exitDy=0;entryX=0;entryY=0.35;entryDx=0;entryDy=0;" edge="1" parent="1" source="embedding_job" target="embedding_api">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="0.0" y="-17.0" as="offset" />
           </mxGeometry>
@@ -32,14 +32,14 @@
             <mxPoint x="0.0" y="17.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e4" value="코멘트·승인 답변 조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.34;exitY=0;exitDx=0;exitDy=0;entryX=0.34;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="embedding_job">
+        <mxCell id="e4" value="검수 코멘트&lt;br&gt;조회" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.34;exitY=0;exitDx=0;exitDy=0;entryX=0.34;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="processing_db" target="embedding_job">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-120.0" y="8.0" as="offset" />
+            <mxPoint x="-50" y="8.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e5" value="임베딩 벡터 저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.66;exitY=1;exitDx=0;exitDy=0;entryX=0.66;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="embedding_job" target="processing_db">
+        <mxCell id="e5" value="임베딩 벡터&lt;br&gt;저장" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.66;exitY=1;exitDx=0;exitDy=0;entryX=0.66;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="embedding_job" target="processing_db">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="115.0" y="8.0" as="offset" />
+            <mxPoint x="50" y="8.0" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="heading" value="검색용 벡터를 만드는 보조 흐름" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#243a30;fontFamily=Helvetica;fontSize=18;fontStyle=1;" vertex="1" parent="1">

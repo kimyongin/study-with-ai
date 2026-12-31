@@ -13,7 +13,7 @@ anchor: lesson-01
 아래 그림은 문의 접수, AI 분류, 사람의 분류 검수, 답변 생성, 사람의 답변 검수를 한 구성에 놓았습니다. 임베딩 작업은 이 처리 상태와 별도로 동작합니다. 문의와 검수 결과를 임베딩 API로 벡터화하고, 벡터를 처리 DB에 저장하는 보조 흐름은 03장에서 따로 보여줍니다.
 
 ```html-figure
-<figure class="guide-figure support-overview"><h3>문의가 접수돼 확정 답변으로 이어지는 전체 구성</h3><img src="./support-workflow/overview.svg" alt="고객 문의가 CS 서비스와 수집 기능을 거쳐 문의 원본 DB에 저장되고, 분류 데몬과 답변 생성 데몬이 LLM API 및 문의 처리 DB를 사용하며, 운영자가 CS 운영 도구에서 결과를 검수해 확정 답변을 CS 서비스에 전달하는 전체 시스템 구성"><figcaption>전체 흐름에서 접수·분류·검수·답변 생성이 연결되는 모습을 봅니다. 화살표는 데이터 전달과 API 호출 방향을 나타냅니다. 임베딩은 처리 DB에 붙는 보조 검색 경로로 별도 설명합니다. <a href="./support-workflow/overview.drawio" download>draw.io 원본 다운로드</a></figcaption></figure>
+<figure class="guide-figure support-overview"><h3>문의가 접수돼 확정 답변으로 이어지는 전체 구성</h3><img src="./support-workflow/overview-01.svg" alt="고객 문의가 CS 서비스와 수집 기능을 거쳐 문의 원본 DB에 저장되고, 분류 데몬과 답변 생성 데몬이 LLM API 및 문의 처리 DB를 사용하며, 운영자가 CS 운영 도구에서 결과를 검수해 확정 답변을 CS 서비스에 전달하는 전체 시스템 구성"><figcaption>전체 흐름에서 접수·분류·검수·답변 생성이 연결되는 모습을 봅니다. 화살표는 데이터 전달과 API 호출 방향을 나타냅니다. 임베딩은 처리 DB에 붙는 보조 검색 경로로 별도 설명합니다. 주황색 ① 화살표가 이 장에서 다루는 문의 접수 구간입니다. <a href="./support-workflow/overview.drawio" download>draw.io 원본 (장별 페이지) 다운로드</a></figcaption></figure>
 ```
 
 문의의 업무 상태와 임베딩 작업 상태를 분리합니다. 벡터 API가 실패해도 원문, AI 제안, 사람의 결정과 최종 답변은 저장할 수 있어야 합니다. 분류 데몬은 유사 사례가 준비될 때까지 제한적으로 재시도하거나, 사례 없이 분류를 진행하고 검색 실패 상태를 남기는 정책 중 하나를 정합니다.

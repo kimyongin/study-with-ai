@@ -30,8 +30,8 @@ anchor: lesson-03
 이 장에서는 문의를 벡터로 바꾸고 비슷한 과거 문의를 찾는 부분을 만듭니다. 검색된 사례는 뒤의 분류와 답변 생성 단계에서 맥락으로 쓰입니다.
 
 ```html-figure
-<figure class="guide-figure support-overview"><h3>전체 구성에서 임베딩 검색이 보조하는 위치</h3><img src="./support-workflow/overview.svg" alt="고객 문의가 CS 서비스와 수집 기능을 거쳐 문의 원본 DB에 저장되고, 분류 데몬과 답변 생성 데몬이 LLM API 및 문의 처리 DB를 사용하며, 운영자가 CS 운영 도구에서 결과를 검수해 확정 답변을 CS 서비스에 전달하는 전체 시스템 구성"><figcaption>문의와 검수 결과의 벡터 저장·유사도 검색은 처리 DB에 붙는 보조 경로입니다. 화살표는 데이터 전달과 API 호출 방향을 나타냅니다. 문의와 검수 결과를 벡터화해 유사도를 찾는 보조 흐름을 살펴봅니다.</figcaption></figure>
-<figure class="guide-figure support-overview"><h3>원문·검수 기록에서 벡터를 만드는 흐름</h3><img src="./support-workflow/embedding-flow.svg" alt="문의 원본 DB의 문의와 문의 처리 DB의 검수 코멘트를 임베딩 작업이 읽고, 임베딩 API를 호출해 받은 벡터를 문의 처리 DB에 모델 버전과 함께 저장하는 흐름"><figcaption>문의 원문은 문의 원본 DB에서, 검수 코멘트는 문의 처리 DB에서 읽습니다. 작업은 임베딩 API 응답을 받은 뒤 벡터를 처리 DB에 저장합니다. 승인 답변 자체의 벡터는 별도의 답변 텍스트 검색이 필요할 때 추가합니다. <a href="./support-workflow/embedding-flow.drawio" download>draw.io 원본 다운로드</a></figcaption></figure>
+<figure class="guide-figure support-overview"><h3>전체 구성에서 임베딩 검색이 보조하는 위치</h3><img src="./support-workflow/overview-03.svg" alt="고객 문의가 CS 서비스와 수집 기능을 거쳐 문의 원본 DB에 저장되고, 분류 데몬과 답변 생성 데몬이 LLM API 및 문의 처리 DB를 사용하며, 운영자가 CS 운영 도구에서 결과를 검수해 확정 답변을 CS 서비스에 전달하는 전체 시스템 구성"><figcaption>문의와 검수 결과의 벡터 저장·유사도 검색은 처리 DB에 붙는 보조 경로입니다. 화살표는 데이터 전달과 API 호출 방향을 나타냅니다. 주황색 ③ 화살표가 이 장에서 다루는 검색 흐름입니다. <a href="./support-workflow/overview.drawio" download>draw.io 원본 (장별 페이지)</a></figcaption></figure>
+<figure class="guide-figure support-overview"><h3>원문·검수 기록에서 벡터를 만드는 흐름</h3><img src="./support-workflow/embedding-flow.svg" alt="문의 원본 DB의 문의와 문의 처리 DB의 검수 코멘트를 임베딩 작업이 읽고, 임베딩 API를 호출해 받은 벡터를 문의 처리 DB에 모델 버전과 함께 저장하는 흐름"><figcaption>문의 원문은 문의 원본 DB에서, 검수 코멘트는 문의 처리 DB에서 읽습니다. 작업은 임베딩 API 응답을 받은 뒤 벡터를 처리 DB에 저장합니다. 주황색 ③이 API 요청 흐름을 표시합니다. 승인 답변 자체의 벡터는 별도의 답변 텍스트 검색이 필요할 때 추가합니다. <a href="./support-workflow/embedding-flow.drawio" download>draw.io 원본 다운로드</a></figcaption></figure>
 ```
 
 ## 실습하기

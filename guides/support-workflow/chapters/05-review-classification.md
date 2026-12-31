@@ -15,7 +15,7 @@ anchor: lesson-05
 이 장에서는 AI 제안 다음에 사람이 결과를 승인하거나 수정하는 단계를 만듭니다. 이 검수가 끝나야 문의가 답변 초안 생성 단계로 넘어갑니다.
 
 ```html-figure
-<figure class="guide-figure support-overview"><h3>전체 구성에서 사람의 분류 검수가 일어나는 위치</h3><img src="./support-workflow/overview.svg" alt="고객 문의가 CS 서비스와 수집 기능을 거쳐 문의 원본 DB에 저장되고, 분류 데몬과 답변 생성 데몬이 LLM API 및 문의 처리 DB를 사용하며, 운영자가 CS 운영 도구에서 결과를 검수해 확정 답변을 CS 서비스에 전달하는 전체 시스템 구성"><figcaption>운영 도구에서 확정 분류와 코멘트를 처리 DB에 저장합니다. 화살표는 데이터 전달과 API 호출 방향을 나타냅니다. 운영자 검수 결과가 처리 DB에 기록되는 흐름을 살펴봅니다.</figcaption></figure>
+<figure class="guide-figure support-overview"><h3>전체 구성에서 사람의 분류 검수가 일어나는 위치</h3><img src="./support-workflow/overview-05.svg" alt="고객 문의가 CS 서비스와 수집 기능을 거쳐 문의 원본 DB에 저장되고, 분류 데몬과 답변 생성 데몬이 LLM API 및 문의 처리 DB를 사용하며, 운영자가 CS 운영 도구에서 결과를 검수해 확정 답변을 CS 서비스에 전달하는 전체 시스템 구성"><figcaption>운영 도구에서 확정 분류와 코멘트를 처리 DB에 저장합니다. 화살표는 데이터 전달과 API 호출 방향을 나타냅니다. 운영자 검수 결과가 처리 DB에 기록되는 흐름을 살펴봅니다. 주황색 번호가 붙은 화살표가 이 장에서 다루는 구간입니다. <a href="./support-workflow/overview.drawio" download>draw.io 원본 (장별 페이지)</a></figcaption></figure>
 ```
 
 ## 실습하기

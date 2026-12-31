@@ -15,7 +15,7 @@ anchor: lesson-07
 이 장에서는 생성된 초안을 사람이 확인해 최종 답변으로 확정하는 마지막 단계를 만듭니다. 승인된 결과는 이후 비슷한 문의의 참고 자료로 다시 검색될 수 있습니다.
 
 ```html-figure
-<figure class="guide-figure support-overview"><h3>전체 구성에서 답변이 확정되는 위치</h3><img src="./support-workflow/overview.svg" alt="고객 문의가 CS 서비스와 수집 기능을 거쳐 문의 원본 DB에 저장되고, 분류 데몬과 답변 생성 데몬이 LLM API 및 문의 처리 DB를 사용하며, 운영자가 CS 운영 도구에서 결과를 검수해 확정 답변을 CS 서비스에 전달하는 전체 시스템 구성"><figcaption>사람이 초안을 검수하고 확정 답변을 CS 서비스로 전달합니다. 화살표는 데이터 전달과 API 호출 방향을 나타냅니다. 검수된 답변을 CS 서비스에 전달하는 흐름을 살펴봅니다.</figcaption></figure>
+<figure class="guide-figure support-overview"><h3>전체 구성에서 답변이 확정되는 위치</h3><img src="./support-workflow/overview-07.svg" alt="고객 문의가 CS 서비스와 수집 기능을 거쳐 문의 원본 DB에 저장되고, 분류 데몬과 답변 생성 데몬이 LLM API 및 문의 처리 DB를 사용하며, 운영자가 CS 운영 도구에서 결과를 검수해 확정 답변을 CS 서비스에 전달하는 전체 시스템 구성"><figcaption>사람이 초안을 검수하고 확정 답변을 CS 서비스로 전달합니다. 화살표는 데이터 전달과 API 호출 방향을 나타냅니다. 검수된 답변을 CS 서비스에 전달하는 흐름을 살펴봅니다. 주황색 번호가 붙은 화살표가 이 장에서 다루는 구간입니다. <a href="./support-workflow/overview.drawio" download>draw.io 원본 (장별 페이지)</a></figcaption></figure>
 ```
 
 ## 실습하기

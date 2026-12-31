@@ -40,9 +40,9 @@
   <text class="edge-label" x="285" y="150" style="fill:#965c00;font-size:14px;font-weight:700">
     <tspan class="step-mark" style="font-size:23px;font-weight:800;fill:#b46100">①</tspan> 문의 등록</text>
   <text class="edge-label" x="575" y="150" style="fill:#965c00;font-size:14px;font-weight:700">
-    <tspan class="step-mark" style="font-size:23px;font-weight:800;fill:#b46100">①</tspan> 등록 문의 수집</text>
+    <tspan class="step-mark" style="font-size:23px;font-weight:800;fill:#b46100">①</tspan> 문의 수집</text>
   <text class="edge-label" x="865" y="150" style="fill:#965c00;font-size:14px;font-weight:700">
-    <tspan class="step-mark" style="font-size:23px;font-weight:800;fill:#b46100">①</tspan> 원문·ID 저장</text>
+    <tspan class="step-mark" style="font-size:23px;font-weight:800;fill:#b46100">①</tspan> 원문 저장</text>
   <text class="edge-label" x="410" y="326" style="fill:#aeb8b2;font-size:12px">
     <tspan x="410" dy="-7">확정 답변</tspan>
     <tspan x="410" dy="16">전달</tspan>

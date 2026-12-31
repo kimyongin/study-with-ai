@@ -48,9 +48,9 @@
   <text class="edge-label" x="575" y="425" style="fill:#aeb8b2;font-size:12px">검수 결과 저장</text>
   <text class="edge-label" x="575" y="535" style="fill:#aeb8b2;font-size:12px">제안 · 초안 조회</text>
   <text class="edge-label" x="865" y="425" style="fill:#965c00;font-size:14px;font-weight:700">
-    <tspan class="step-mark" style="font-size:23px;font-weight:800;fill:#b46100">③</tspan> 대기 작업 조회</text>
+    <tspan class="step-mark" style="font-size:23px;font-weight:800;fill:#b46100">③</tspan> 대기 작업</text>
   <text class="edge-label" x="865" y="535" style="fill:#965c00;font-size:14px;font-weight:700">
-    <tspan class="step-mark" style="font-size:23px;font-weight:800;fill:#b46100">③</tspan> 분류안 저장</text>
+    <tspan class="step-mark" style="font-size:23px;font-weight:800;fill:#b46100">③</tspan> 제안 저장</text>
   <text class="edge-label" x="1155" y="425" style="fill:#965c00;font-size:14px;font-weight:700">
     <tspan class="step-mark" style="font-size:23px;font-weight:800;fill:#b46100">③</tspan> 분류 요청</text>
   <text class="edge-label" x="1155" y="535" style="fill:#965c00;font-size:14px;font-weight:700">

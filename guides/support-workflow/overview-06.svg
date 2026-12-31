@@ -48,7 +48,7 @@
   <text class="edge-label" x="285" y="440" style="fill:#965c00;font-size:14px;font-weight:700">
     <tspan class="step-mark" style="font-size:23px;font-weight:800;fill:#b46100">⑥</tspan> 초안 검수</text>
   <text class="edge-label" x="575" y="425" style="fill:#965c00;font-size:14px;font-weight:700">
-    <tspan class="step-mark" style="font-size:23px;font-weight:800;fill:#b46100">⑥</tspan> 검수 결과 저장</text>
+    <tspan class="step-mark" style="font-size:23px;font-weight:800;fill:#b46100">⑥</tspan> 검수 저장</text>
   <text class="edge-label" x="575" y="535" style="fill:#aeb8b2;font-size:12px">제안 · 초안 조회</text>
   <text class="edge-label" x="865" y="425" style="fill:#aeb8b2;font-size:12px">대기 문의·사례</text>
   <text class="edge-label" x="865" y="535" style="fill:#aeb8b2;font-size:12px">분류 결과 저장</text>

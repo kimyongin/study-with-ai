@@ -48,7 +48,7 @@
   <text class="edge-label" x="575" y="425" style="fill:#aeb8b2;font-size:12px">검수 결과 저장</text>
   <text class="edge-label" x="575" y="535" style="fill:#aeb8b2;font-size:12px">제안 · 초안 조회</text>
   <text class="edge-label" x="865" y="425" style="fill:#965c00;font-size:14px;font-weight:700">
-    <tspan class="step-mark" style="font-size:23px;font-weight:800;fill:#b46100">②</tspan> 유사 문의 후보 조회</text>
+    <tspan class="step-mark" style="font-size:23px;font-weight:800;fill:#b46100">②</tspan> 유사 검색</text>
   <text class="edge-label" x="865" y="535" style="fill:#aeb8b2;font-size:12px">분류 결과 저장</text>
   <text class="edge-label" x="1155" y="425" style="fill:#aeb8b2;font-size:12px">분류 요청</text>
   <text class="edge-label" x="1155" y="535" style="fill:#aeb8b2;font-size:12px">분류 응답</text>

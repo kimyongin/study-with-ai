@@ -6,35 +6,39 @@ anchor: lesson-03
 
 ## 개념
 
-문의가 들어오면 LLM 제공자의 임베딩 API에 텍스트를 보내 벡터를 받습니다. 벡터와 함께 문의 ID, 모델 버전, 생성 시각을 저장하면 나중에 원문과 연결하고 재생성 대상을 찾을 수 있습니다.
+임베딩 작업은 텍스트가 저장된 뒤 별도로 실행됩니다. 새 문의는 문의 원본 DB의 문의 ID를 입력으로 쓰고, 분류·답변 코멘트는 문의 처리 DB의 검수 기록 ID를 입력으로 씁니다. 작업이 텍스트와 모델 버전을 임베딩 API에 보내 받은 벡터를 처리 DB에 저장합니다. 승인 답변 자체의 임베딩은 답변 텍스트를 직접 찾을 필요가 있을 때 추가합니다. API 호출이 실패해도 원문과 검수 이력은 그대로 남고 임베딩 작업만 재시도됩니다.
 
-검색할 때는 새 문의도 같은 임베딩 모델로 변환한 뒤 PostgreSQL에서 가까운 벡터를 찾습니다. 검색 결과에는 거리값이나 유사도 점수와 원문을 함께 표시해 사람이 관련성을 판단할 수 있게 합니다. 처음부터 인덱스 종류를 서두르기보다 작은 데이터로 결과를 확인한 뒤 데이터 크기에 맞춰 인덱스를 선택합니다.
+검색할 때는 새 문의도 같은 임베딩 모델 버전으로 변환한 뒤 PostgreSQL에서 가까운 벡터를 찾습니다. 분류 사례 검색은 사람이 확정한 분류가 있는 문의만 후보로 삼고, 답변 생성은 유사 문의를 찾은 뒤 그 문의의 승인 답변만 가져옵니다. 댓글 검색은 코멘트 종류와 연결된 문의·검수 기록을 함께 반환합니다. 검색 결과에는 유사도와 원문, 확정 상태를 같이 보여줘 사람이 관련성을 판단할 수 있게 합니다.
 
 `pgvector`의 코사인 거리 연산자 `<=>`는 값이 작을수록 두 벡터가 가깝습니다. 예를 들어 문의 임베딩을 `vector(1536)`으로 선언했다면 검색 벡터도 같은 차원이어야 합니다. `1536`은 예시일 뿐이며, 실제 차원은 선택한 임베딩 모델 문서에서 확인합니다.
 
 | 순서 | SQL 조각 |
 | --- | --- |
-| 1 | `SELECT inquiry_id, 1 - (embedding <=> $1::vector) AS similarity` |
-| 2 | `FROM inquiry_embeddings WHERE model_name = $2 AND source_type = 'inquiry'` |
-| 3 | `ORDER BY embedding <=> $1::vector LIMIT 5` |
+| 1 | `SELECT e.source_id, r.final_category, 1 - (e.embedding <=> $1::vector) AS similarity` |
+| 2 | `FROM embeddings e JOIN classification_reviews r ON r.inquiry_id = e.source_id` |
+| 3 | `WHERE e.source_type = 'inquiry' AND e.model_version = $2 AND r.final_category IS NOT NULL AND r.reviewed_at IS NOT NULL` |
+| 4 | `ORDER BY e.embedding <=> $1::vector LIMIT $3` |
 
-위 쿼리에서 `$1`은 같은 모델로 만든 검색 벡터이고 `$2`는 모델 식별자입니다. 실제 컬럼과 파라미터 바인딩 문법은 프로젝트의 데이터 접근 계층에 맞춥니다. 데이터가 적을 때는 전체 비교로 결과를 먼저 확인하고, 커진 뒤 `vector_cosine_ops`를 쓰는 인덱스를 검토합니다. 모델이 다르거나 차원이 다른 벡터를 한 검색에 섞지 않습니다.
+위 쿼리는 구조를 보여주는 예시입니다. `$1`은 같은 모델 버전으로 만든 검색 벡터, `$2`는 모델 버전, `$3`은 결과 개수입니다. 실제 테이블과 검수 상태 이름은 기존 스키마에 맞춥니다. 답변 초안용 검색에서는 유사 문의 ID로 승인 답변을 조인하고, 검수 이력에 승인된 답변이 없는 문의는 후보에서 뺍니다. 개인정보 접근 경계와 보존 정책도 검색 조건에 반영합니다.
 
-한 임베딩 컬럼에 같은 차원의 벡터를 저장하는 경우 다음 인덱스를 검토할 수 있습니다. 실제 데이터 크기와 질의 패턴으로 인덱스 전후의 검색 결과와 응답 시간을 비교한 뒤 적용합니다.
+검수 이력을 변경 이벤트로 누적한다면 문의마다 최신 확정 분류 한 건만 고르는 뷰나 CTE를 만든 뒤 임베딩과 조인합니다. 여러 검수 이벤트를 그대로 조인하면 한 문의가 검색 결과에 중복될 수 있습니다.
 
-인덱스 정의는 `CREATE INDEX inquiry_embeddings_cosine_hnsw ON inquiry_embeddings USING hnsw (embedding vector_cosine_ops);`와 같습니다.
+원문 종류·모델 버전별로 비교 가능한 벡터만 한 검색에 넣습니다. 모델이 바뀌면 새 버전 벡터를 별도로 만들고 필요한 경우 재임베딩을 진행합니다. 작은 데이터에서는 정확 검색 결과를 기준으로 삼고, 데이터가 커지면 `vector_cosine_ops` 인덱스를 검토합니다. 근사 검색은 후보 순서가 달라질 수 있으므로 실제 문의로 인덱스 전후의 품질과 응답 시간을 비교한 뒤 적용합니다.
+
+인덱스 정의는 `CREATE INDEX embeddings_cosine_hnsw ON embeddings USING hnsw (embedding vector_cosine_ops);`와 같습니다. 실제 테이블이 모델 버전이나 원본 종류별로 분리되어 있다면 인덱스 대상도 그 구조에 맞춥니다.
 
 이 장에서는 문의를 벡터로 바꾸고 비슷한 과거 문의를 찾는 부분을 만듭니다. 검색된 사례는 뒤의 분류와 답변 생성 단계에서 맥락으로 쓰입니다.
 
 ```html-figure
 <figure class="guide-figure support-overview"><h3>전체 구성에서 임베딩 검색이 보조하는 위치</h3><img src="./support-workflow/overview.svg" alt="고객 문의가 CS 서비스와 수집 기능을 거쳐 문의 원본 DB에 저장되고, 분류 데몬과 답변 생성 데몬이 LLM API 및 문의 처리 DB를 사용하며, 운영자가 CS 운영 도구에서 결과를 검수해 확정 답변을 CS 서비스에 전달하는 전체 시스템 구성"><figcaption>문의와 검수 결과의 벡터 저장·유사도 검색은 처리 DB에 붙는 보조 경로입니다. 화살표는 데이터 전달과 API 호출 방향을 나타냅니다. 문의와 검수 결과를 벡터화해 유사도를 찾는 보조 흐름을 살펴봅니다.</figcaption></figure>
+<figure class="guide-figure support-overview"><h3>원문·검수 기록에서 벡터를 만드는 흐름</h3><img src="./support-workflow/embedding-flow.svg" alt="문의 원본 DB의 문의와 문의 처리 DB의 검수 코멘트를 임베딩 작업이 읽고, 임베딩 API를 호출해 받은 벡터를 문의 처리 DB에 모델 버전과 함께 저장하는 흐름"><figcaption>문의 원문은 문의 원본 DB에서, 검수 코멘트는 문의 처리 DB에서 읽습니다. 작업은 임베딩 API 응답을 받은 뒤 벡터를 처리 DB에 저장합니다. 승인 답변 자체의 벡터는 별도의 답변 텍스트 검색이 필요할 때 추가합니다. <a href="./support-workflow/embedding-flow.drawio" download>draw.io 원본 다운로드</a></figcaption></figure>
 ```
 
 ## 실습하기
 
 ### 목표
 
-- LLM API에서 임베딩을 받아 PostgreSQL에 저장합니다.
+- 임베딩 API에서 벡터를 받아 PostgreSQL에 저장합니다.
 - 샘플 문의와 비슷한 과거 문의를 찾아 관련성과 순서를 확인합니다.
 
 ### 프롬프트

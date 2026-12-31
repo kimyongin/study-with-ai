@@ -318,8 +318,34 @@ let nextDiagramId = 0;
 
 function getMermaidRenderer() {
   if (!mermaidRenderer) {
-    mermaidRenderer = import('https://cdn.jsdelivr.net/npm/beautiful-mermaid@1.1.3/+esm')
-      .then(({renderMermaidSVG}) => renderMermaidSVG)
+    mermaidRenderer = import('https://cdn.jsdelivr.net/npm/mermaid@11.17.2/dist/mermaid.esm.min.mjs')
+      .then(({default: mermaid}) => {
+        mermaid.initialize({
+          startOnLoad: false,
+          securityLevel: 'strict',
+          theme: 'base',
+          themeVariables: {
+            background: 'transparent',
+            primaryColor: mermaidTheme.surface,
+            primaryTextColor: mermaidTheme.fg,
+            primaryBorderColor: mermaidTheme.border,
+            lineColor: mermaidTheme.line,
+            actorBkg: mermaidTheme.surface,
+            actorBorder: mermaidTheme.border,
+            actorTextColor: mermaidTheme.fg,
+            actorLineColor: mermaidTheme.line,
+            signalColor: mermaidTheme.line,
+            signalTextColor: mermaidTheme.fg,
+            labelBoxBkgColor: mermaidTheme.bg,
+            labelBoxBorderColor: mermaidTheme.border,
+            labelTextColor: mermaidTheme.fg,
+            noteBkgColor: mermaidTheme.surface,
+            noteBorderColor: mermaidTheme.border,
+            noteTextColor: mermaidTheme.fg,
+          },
+        });
+        return async (source, id) => (await mermaid.render(id, source)).svg;
+      })
       .catch(error => {
         mermaidRenderer = undefined;
         throw error;
@@ -405,8 +431,9 @@ async function renderLessonDiagrams(anchor) {
     try {
       const isSequence = /^\s*sequenceDiagram\b/.test(diagram);
       const renderSource = isSequence ? prepareSequenceForDisplay(diagram) : diagram;
-      const svg = renderMermaid(renderSource, mermaidTheme);
-      slot.replaceChildren(styleMermaid(svg, 'guide-mermaid-'+(++nextDiagramId), title, description));
+      const id = 'guide-mermaid-'+(++nextDiagramId);
+      const svg = await renderMermaid(renderSource, id);
+      slot.replaceChildren(styleMermaid(svg, id, title, description));
     } catch (error) {
       slot.textContent = 'Mermaid 그림을 표시하지 못했습니다.';
       console.warn('Could not render Mermaid diagram.', error);

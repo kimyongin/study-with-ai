@@ -6,6 +6,8 @@ anchor: lesson-02
 
 ## 개념
 
+문의 수집 기능은 원문을 문의 원본 DB에 저장합니다. 분류 데몬과 답변 생성 데몬은 문의 처리 DB를 통해 작업을 이어갑니다. 실제 환경에서는 두 DB가 같은 PostgreSQL 인스턴스 안의 스키마나 테이블일 수 있습니다. 경계는 저장 위치보다 담당하는 데이터와 접근 흐름으로 구분합니다.
+
 문의 본문과 임베딩은 문의 ID로 연결합니다. AI가 제안한 분류와 사람이 확정한 분류도 구분해서 저장해야 나중에 모델의 결과와 실제 검수 결과를 비교할 수 있습니다.
 
 초안이나 검수 결과를 기존 문의 행에 덮어쓰면 누가 무엇을 바꿨는지 알기 어렵습니다. 상태와 검수 이력을 분리하고, 코멘트에는 작성자와 시각을 함께 기록하는 구조를 검토합니다. 실제 테이블과 이름은 기존 시스템의 규칙에 맞춥니다.
@@ -24,24 +26,8 @@ anchor: lesson-02
 
 처리 중간에 오류가 나도 문의 원문과 이미 끝난 검수 기록은 보존해야 합니다. 데몬이 읽을 작업 상태와 사람이 확정한 이력을 구별하고, 같은 작업이 재시도될 때 기존 결과를 어떻게 찾을지 기존 시스템의 작업 ID 규칙에 맞춥니다.
 
-```mermaid
-%% title: 처리 단계별 PostgreSQL 읽기와 쓰기
-%% description: API와 데몬이 각 단계의 결과를 PostgreSQL에 저장하고 다음 단계가 조회합니다.
-sequenceDiagram
-    participant API as 기존 서버 API
-    participant DB as PostgreSQL
-    participant CW as 분류 데몬
-    participant R as 사람 검수자
-    participant RW as 답변 생성 데몬
-    API->>DB: 문의와 문의 벡터 저장
-    CW->>DB: 분류 대기 문의 조회
-    CW->>DB: AI 분류와 처리 상태 저장
-    R->>API: 확정 분류와 코멘트 제출
-    API->>DB: 검수 이력 저장
-    RW->>DB: 답변 대기 문의와 승인 답변 조회
-    RW->>DB: 초안과 참고 자료 ID 저장
-    R->>API: 답변 승인 또는 재작성 제출
-    API->>DB: 최종 답변과 코멘트 저장
+```html-figure
+<figure class="guide-figure"><h3>원본 DB와 처리 DB가 데이터를 주고받는 위치</h3><div class="pipeline-map"><div class="pipeline-stage is-active"><div class="pipeline-stage-heading"><span class="pipeline-stage-number">1</span><span>문의 접수와 원문 저장</span></div><div class="pipeline-flow"><div class="pipeline-node person">고객</div><div class="pipeline-arrow"><span class="pipeline-arrow-label">문의 등록</span><span class="pipeline-arrow-line" aria-hidden="true">→</span></div><div class="pipeline-node system">CS 서비스</div><div class="pipeline-arrow"><span class="pipeline-arrow-label">문의 가져오기</span><span class="pipeline-arrow-line" aria-hidden="true">→</span></div><div class="pipeline-node system">문의 수집 기능</div><div class="pipeline-arrow"><span class="pipeline-arrow-label">원문 저장</span><span class="pipeline-arrow-line" aria-hidden="true">→</span></div><div class="pipeline-node database">문의 원본 DB</div></div></div><div class="pipeline-stage is-active"><div class="pipeline-stage-heading"><span class="pipeline-stage-number">2</span><span>AI 1차 분류</span></div><div class="pipeline-flow"><div class="pipeline-node database">문의 원본 DB</div><div class="pipeline-arrow"><span class="pipeline-arrow-label">대기 문의 조회</span><span class="pipeline-arrow-line" aria-hidden="true">→</span></div><div class="pipeline-node daemon">분류 데몬</div><div class="pipeline-arrow"><span class="pipeline-arrow-label">문의 전달 · 분류 요청과 응답</span><span class="pipeline-arrow-line" aria-hidden="true">→</span></div><div class="pipeline-node model">LLM API<br>분류</div><div class="pipeline-arrow"><span class="pipeline-arrow-label">분류 결과 저장</span><span class="pipeline-arrow-line" aria-hidden="true">→</span></div><div class="pipeline-node database">문의 처리 DB</div></div></div><div class="pipeline-stage is-active"><div class="pipeline-stage-heading"><span class="pipeline-stage-number">3</span><span>사람의 분류 검수</span></div><div class="pipeline-flow"><div class="pipeline-node database">문의 처리 DB</div><div class="pipeline-arrow"><span class="pipeline-arrow-label">제안 조회</span><span class="pipeline-arrow-line" aria-hidden="true">→</span></div><div class="pipeline-node system">CS 운영 도구</div><div class="pipeline-arrow"><span class="pipeline-arrow-label">검수 내용 표시</span><span class="pipeline-arrow-line" aria-hidden="true">→</span></div><div class="pipeline-node person">운영자</div><div class="pipeline-arrow"><span class="pipeline-arrow-label">승인·재분류</span><span class="pipeline-arrow-line" aria-hidden="true">→</span></div><div class="pipeline-node system">CS 운영 도구</div><div class="pipeline-arrow"><span class="pipeline-arrow-label">확정값·코멘트 저장</span><span class="pipeline-arrow-line" aria-hidden="true">→</span></div><div class="pipeline-node database">문의 처리 DB</div></div></div><div class="pipeline-stage is-active"><div class="pipeline-stage-heading"><span class="pipeline-stage-number">4</span><span>답변 초안 생성</span></div><div class="pipeline-flow"><div class="pipeline-node database">문의 처리 DB</div><div class="pipeline-arrow"><span class="pipeline-arrow-label">답변 대기 문의 · 참고 답변 조회</span><span class="pipeline-arrow-line" aria-hidden="true">→</span></div><div class="pipeline-node daemon">답변 생성 데몬</div><div class="pipeline-arrow"><span class="pipeline-arrow-label">문의·참고 답변·지침 전달 / 초안 생성 요청</span><span class="pipeline-arrow-line" aria-hidden="true">→</span></div><div class="pipeline-node model">LLM API<br>답변 생성</div><div class="pipeline-arrow"><span class="pipeline-arrow-label">초안·참고 ID 저장</span><span class="pipeline-arrow-line" aria-hidden="true">→</span></div><div class="pipeline-node database">문의 처리 DB</div></div></div><div class="pipeline-stage is-active"><div class="pipeline-stage-heading"><span class="pipeline-stage-number">5</span><span>답변 검수와 전달</span></div><div class="pipeline-flow"><div class="pipeline-node database">문의 처리 DB</div><div class="pipeline-arrow"><span class="pipeline-arrow-label">초안 조회</span><span class="pipeline-arrow-line" aria-hidden="true">→</span></div><div class="pipeline-node system">CS 운영 도구</div><div class="pipeline-arrow"><span class="pipeline-arrow-label">승인·재작성</span><span class="pipeline-arrow-line" aria-hidden="true">→</span></div><div class="pipeline-node person">운영자</div><div class="pipeline-arrow"><span class="pipeline-arrow-label">확정 답변 전달</span><span class="pipeline-arrow-line" aria-hidden="true">→</span></div><div class="pipeline-node system">CS 서비스</div></div></div></div><figcaption>강조된 단계에서 만들거나 확인하는 흐름입니다. 색이 옅은 단계는 앞뒤 맥락입니다.</figcaption></figure>
 ```
 
 ## 실습하기

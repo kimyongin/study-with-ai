@@ -34,7 +34,10 @@
   <text class="edge-label" x="285" y="150">문의 등록</text>
   <text class="edge-label" x="575" y="150">문의 가져오기</text>
   <text class="edge-label" x="865" y="150">원문 저장</text>
-  <text class="edge-label" x="265" y="325" fill="#965c00" style="fill:#965c00">⑦ 확정 답변 전달</text>
+  <text class="edge-label" x="410" y="326" fill="#965c00" style="fill:#965c00">
+    <tspan x="410" dy="-7">⑦ 확정 답변</tspan>
+    <tspan x="410" dy="16">전달</tspan>
+  </text>
   <text class="edge-label" x="285" y="440">문의 검수</text>
   <text class="edge-label" x="575" y="425">검수 결과 저장</text>
   <text class="edge-label" x="575" y="535">제안 · 초안 조회</text>

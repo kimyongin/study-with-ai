@@ -53,9 +53,9 @@
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e4" value="확정 답변 전달" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.16;exitY=0;exitDx=0;exitDy=0;entryX=0.16;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="cs">
+        <mxCell id="e4" value="확정 답변&lt;br&gt;전달" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.16;exitY=0;exitDx=0;exitDy=0;entryX=0.16;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="cs">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-100.0" y="0.0" as="offset" />
+            <mxPoint x="45" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="e5" value="문의 검수" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="operator" target="cs_tool">
@@ -207,9 +207,9 @@
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e4" value="확정 답변 전달" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.16;exitY=0;exitDx=0;exitDy=0;entryX=0.16;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="cs">
+        <mxCell id="e4" value="확정 답변&lt;br&gt;전달" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.16;exitY=0;exitDx=0;exitDy=0;entryX=0.16;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="cs">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-100.0" y="0.0" as="offset" />
+            <mxPoint x="45" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="e5" value="문의 검수" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="operator" target="cs_tool">
@@ -361,9 +361,9 @@
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e4" value="확정 답변 전달" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.16;exitY=0;exitDx=0;exitDy=0;entryX=0.16;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="cs">
+        <mxCell id="e4" value="확정 답변&lt;br&gt;전달" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.16;exitY=0;exitDx=0;exitDy=0;entryX=0.16;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="cs">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-100.0" y="0.0" as="offset" />
+            <mxPoint x="45" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="e5" value="문의 검수" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="operator" target="cs_tool">
@@ -515,9 +515,9 @@
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e4" value="확정 답변 전달" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.16;exitY=0;exitDx=0;exitDy=0;entryX=0.16;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="cs">
+        <mxCell id="e4" value="확정 답변&lt;br&gt;전달" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.16;exitY=0;exitDx=0;exitDy=0;entryX=0.16;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="cs">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-100.0" y="0.0" as="offset" />
+            <mxPoint x="45" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="e5" value="문의 검수" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="operator" target="cs_tool">
@@ -669,9 +669,9 @@
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e4" value="확정 답변 전달" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.16;exitY=0;exitDx=0;exitDy=0;entryX=0.16;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="cs">
+        <mxCell id="e4" value="확정 답변&lt;br&gt;전달" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.16;exitY=0;exitDx=0;exitDy=0;entryX=0.16;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="cs">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-100.0" y="0.0" as="offset" />
+            <mxPoint x="45" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="e5" value="문의 검수" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="operator" target="cs_tool">
@@ -823,9 +823,9 @@
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e4" value="확정 답변 전달" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.16;exitY=0;exitDx=0;exitDy=0;entryX=0.16;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="cs">
+        <mxCell id="e4" value="확정 답변&lt;br&gt;전달" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.16;exitY=0;exitDx=0;exitDy=0;entryX=0.16;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="cs">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-100.0" y="0.0" as="offset" />
+            <mxPoint x="45" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="e5" value="문의 검수" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="operator" target="cs_tool">
@@ -977,9 +977,9 @@
             <mxPoint x="0.0" y="-30.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e4" value="⑦ 확정 답변 전달" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.16;exitY=0;exitDx=0;exitDy=0;entryX=0.16;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="cs">
+        <mxCell id="e4" value="⑦ 확정 답변&lt;br&gt;전달" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c47700;strokeWidth=3.5;endArrow=classic;endFill=0;fontColor=#965c00;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=0.16;exitY=0;exitDx=0;exitDy=0;entryX=0.16;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="cs_tool" target="cs">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-100.0" y="0.0" as="offset" />
+            <mxPoint x="45" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="e5" value="문의 검수" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667c70;strokeWidth=2;endArrow=classic;endFill=0;fontColor=#566b60;fontFamily=Helvetica;fontSize=13;fontStyle=1;labelBackgroundColor=#fbfcfb;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="operator" target="cs_tool">

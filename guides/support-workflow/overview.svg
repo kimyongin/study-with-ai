@@ -7,79 +7,79 @@
  .diagram-title{font:700 20px system-ui,sans-serif;fill:#243a30;text-anchor:middle}
  .node-title{font:700 18px system-ui,sans-serif;fill:#243a30;text-anchor:middle}
  .node-detail{font:600 13px system-ui,sans-serif;fill:#40584a;text-anchor:middle}
- .edge-label{font:600 14px system-ui,sans-serif;fill:#566b60;text-anchor:middle;paint-order:stroke;stroke:#fbfcfb;stroke-width:7px;stroke-linejoin:round}
+ .edge-label{font:600 13px system-ui,sans-serif;fill:#566b60;text-anchor:middle;paint-order:stroke;stroke:#fbfcfb;stroke-width:7px;stroke-linejoin:round}
  .legend-label{font:600 13px system-ui,sans-serif;fill:#40584a}
  </style>
 </defs>
 <rect width="1440" height="900" rx="18" fill="#fbfcfb"/>
 <text class="diagram-title" x="720" y="46">문의가 접수되어 사람이 확정한 답변으로 이어지는 전체 구성</text>
-<path d="M220 185L300 185" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M610 185L490 185" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M800 185L960 185" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M330 415L330 235" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M220 465L300 465" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M490 440L620 440" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M620 490L490 490" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M850 440L980 440" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M980 490L850 490" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M1160 435L1250 435" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M1250 495L1160 495" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M1070 243L1070 415" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M685 529L685 700" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M785 700L785 529" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M830 750L1080 750" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M1080 780L830 780" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
-<text class="edge-label" x="260" y="157">문의 등록</text>
-<text class="edge-label" x="550" y="157">문의 가져오기</text>
-<text class="edge-label" x="880" y="157">원문 저장</text>
-<text class="edge-label" x="245" y="325">확정 답변 전달</text>
-<text class="edge-label" x="260" y="438">문의 검수</text>
-<text class="edge-label" x="555" y="420">검수·코멘트 저장</text>
-<text class="edge-label" x="555" y="512">제안 · 초안 조회</text>
-<text class="edge-label" x="915" y="420">대기 문의 조회</text>
-<text class="edge-label" x="915" y="512">분류 결과 저장</text>
-<text class="edge-label" x="1205" y="415">분류 요청</text>
-<text class="edge-label" x="1205" y="515">분류 응답</text>
-<text class="edge-label" x="1150" y="325">처리 대상 문의</text>
-<text class="edge-label" x="555" y="615">문의 · 승인 답변 조회</text>
-<text class="edge-label" x="900" y="615">초안 · 참고 ID 저장</text>
-<text class="edge-label" x="955" y="728">답변 생성 요청</text>
-<text class="edge-label" x="955" y="803">초안 반환</text>
-<rect x="50" y="137" width="170" height="96" rx="16" fill="#fff5d9" stroke="#c69a37" stroke-width="2"/>
-<text class="node-title" x="135.0" y="191.0">고객</text>
-<rect x="300" y="135" width="190" height="100" rx="16" fill="#f3f7f4" stroke="#9db5a6" stroke-width="2"/>
-<text class="node-title" x="395.0" y="182.0">CS 서비스</text>
-<text class="node-detail" x="395.0" y="209.0">문의 접수 · 답변 전달</text>
-<rect x="610" y="135" width="190" height="100" rx="16" fill="#f3f7f4" stroke="#9db5a6" stroke-width="2"/>
-<text class="node-title" x="705.0" y="182.0">문의 수집 기능</text>
-<text class="node-detail" x="705.0" y="209.0">기존 문의 가져오기</text>
-<rect x="960" y="121" width="230" height="128" rx="16" fill="#e2f4e9" stroke="#188251" stroke-width="2"/>
-<rect x="1135" y="130" width="44" height="22" rx="6" fill="#f3faf6" stroke="#188251" stroke-width="1"/>
-<text x="1157" y="145.5" text-anchor="middle" style="font:700 12px system-ui,sans-serif;fill:#18784c">▤ DB</text>
-<text class="node-title" x="1075.0" y="182.0">문의 원본 DB</text>
-<text class="node-detail" x="1075.0" y="209.0">수집된 문의 원문</text>
-<rect x="50" y="417" width="170" height="96" rx="16" fill="#fff5d9" stroke="#c69a37" stroke-width="2"/>
-<text class="node-title" x="135.0" y="471.0">운영자</text>
-<rect x="300" y="415" width="190" height="100" rx="16" fill="#f3f7f4" stroke="#9db5a6" stroke-width="2"/>
-<text class="node-title" x="395.0" y="462.0">CS 운영 도구</text>
-<text class="node-detail" x="395.0" y="489.0">분류 · 답변 검수</text>
-<rect x="620" y="401" width="230" height="128" rx="16" fill="#e2f4e9" stroke="#188251" stroke-width="2"/>
-<rect x="795" y="410" width="44" height="22" rx="6" fill="#f3faf6" stroke="#188251" stroke-width="1"/>
-<text x="817" y="425.5" text-anchor="middle" style="font:700 12px system-ui,sans-serif;fill:#18784c">▤ DB</text>
-<text class="node-title" x="735.0" y="462.0">문의 처리 DB</text>
-<text class="node-detail" x="735.0" y="489.0">분류 · 검수 · 초안</text>
-<rect x="980" y="415" width="190" height="100" rx="16" fill="#fff7e5" stroke="#b67a08" stroke-width="2"/>
-<text class="node-title" x="1075.0" y="462.0">분류 데몬</text>
-<text class="node-detail" x="1075.0" y="489.0">1차 분류</text>
-<rect x="1240" y="415" width="170" height="100" rx="16" fill="#eee8fb" stroke="#7954c7" stroke-width="2"/>
-<text class="node-title" x="1325.0" y="462.0">LLM API</text>
-<text class="node-detail" x="1325.0" y="489.0">분류</text>
-<rect x="640" y="700" width="190" height="100" rx="16" fill="#fff7e5" stroke="#b67a08" stroke-width="2"/>
-<text class="node-title" x="735.0" y="747.0">답변 생성 데몬</text>
-<text class="node-detail" x="735.0" y="774.0">유사 답변 · 지침 활용</text>
-<rect x="1080" y="700" width="170" height="100" rx="16" fill="#eee8fb" stroke="#7954c7" stroke-width="2"/>
-<text class="node-title" x="1165.0" y="747.0">LLM API</text>
-<text class="node-detail" x="1165.0" y="774.0">답변 생성</text>
+<path d="M235 180L335 180" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M625 180L525 180" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M815 180L915 180" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M365 420L365 230" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M235 470L335 470" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M525 445L625 445" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M625 495L525 495" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M815 445L915 445" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M915 495L815 495" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M1105 445L1205 445" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M1205 495L1105 495" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M1010 230L1010 420" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M675 520L675 700" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M765 700L765 520" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M815 750L915 750" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M915 780L815 780" fill="none" stroke="#667c70" stroke-width="2" marker-end="url(#arrow)"/>
+<text class="edge-label" x="285" y="150">문의 등록</text>
+<text class="edge-label" x="575" y="150">문의 가져오기</text>
+<text class="edge-label" x="865" y="150">원문 저장</text>
+<text class="edge-label" x="265" y="325">확정 답변 전달</text>
+<text class="edge-label" x="285" y="440">문의 검수</text>
+<text class="edge-label" x="575" y="425">검수 결과 저장</text>
+<text class="edge-label" x="575" y="535">제안 · 초안 조회</text>
+<text class="edge-label" x="865" y="425">대기 문의 조회</text>
+<text class="edge-label" x="865" y="535">분류 결과 저장</text>
+<text class="edge-label" x="1155" y="425">분류 요청</text>
+<text class="edge-label" x="1155" y="535">분류 응답</text>
+<text class="edge-label" x="1070" y="325">처리 대상 문의</text>
+<text class="edge-label" x="555" y="610">문의 · 승인 답변 조회</text>
+<text class="edge-label" x="875" y="610">초안 · 참고 ID 저장</text>
+<text class="edge-label" x="865" y="710">답변 생성 요청</text>
+<text class="edge-label" x="865" y="810">초안 반환</text>
+<rect x="45" y="130" width="190" height="100" rx="16" fill="#fff5d9" stroke="#c69a37" stroke-width="2"/>
+<text class="node-title" x="140.0" y="186.0">고객</text>
+<rect x="335" y="130" width="190" height="100" rx="16" fill="#f3f7f4" stroke="#9db5a6" stroke-width="2"/>
+<text class="node-title" x="430.0" y="177.0">CS 서비스</text>
+<text class="node-detail" x="430.0" y="204.0">문의 접수 · 답변 전달</text>
+<rect x="625" y="130" width="190" height="100" rx="16" fill="#f3f7f4" stroke="#9db5a6" stroke-width="2"/>
+<text class="node-title" x="720.0" y="177.0">문의 수집 기능</text>
+<text class="node-detail" x="720.0" y="204.0">CS 문의 수집</text>
+<rect x="915" y="130" width="190" height="100" rx="16" fill="#e2f4e9" stroke="#188251" stroke-width="2"/>
+<rect x="1050" y="139" width="44" height="22" rx="6" fill="#f3faf6" stroke="#188251" stroke-width="1"/>
+<text x="1072" y="154.5" text-anchor="middle" style="font:700 12px system-ui,sans-serif;fill:#18784c">▤ DB</text>
+<text class="node-title" x="1010.0" y="177.0">문의 원본 DB</text>
+<text class="node-detail" x="1010.0" y="204.0">수집된 원문</text>
+<rect x="45" y="420" width="190" height="100" rx="16" fill="#fff5d9" stroke="#c69a37" stroke-width="2"/>
+<text class="node-title" x="140.0" y="476.0">운영자</text>
+<rect x="335" y="420" width="190" height="100" rx="16" fill="#f3f7f4" stroke="#9db5a6" stroke-width="2"/>
+<text class="node-title" x="430.0" y="467.0">CS 운영 도구</text>
+<text class="node-detail" x="430.0" y="494.0">분류 · 답변 검수</text>
+<rect x="625" y="420" width="190" height="100" rx="16" fill="#e2f4e9" stroke="#188251" stroke-width="2"/>
+<rect x="760" y="429" width="44" height="22" rx="6" fill="#f3faf6" stroke="#188251" stroke-width="1"/>
+<text x="782" y="444.5" text-anchor="middle" style="font:700 12px system-ui,sans-serif;fill:#18784c">▤ DB</text>
+<text class="node-title" x="720.0" y="467.0">문의 처리 DB</text>
+<text class="node-detail" x="720.0" y="494.0">분류 · 검수 · 초안</text>
+<rect x="915" y="420" width="190" height="100" rx="16" fill="#fff7e5" stroke="#b67a08" stroke-width="2"/>
+<text class="node-title" x="1010.0" y="467.0">분류 데몬</text>
+<text class="node-detail" x="1010.0" y="494.0">1차 분류</text>
+<rect x="1205" y="420" width="190" height="100" rx="16" fill="#eee8fb" stroke="#7954c7" stroke-width="2"/>
+<text class="node-title" x="1300.0" y="467.0">LLM API</text>
+<text class="node-detail" x="1300.0" y="494.0">분류</text>
+<rect x="625" y="700" width="190" height="100" rx="16" fill="#fff7e5" stroke="#b67a08" stroke-width="2"/>
+<text class="node-title" x="720.0" y="747.0">답변 생성 데몬</text>
+<text class="node-detail" x="720.0" y="774.0">유사 답변 · 지침 활용</text>
+<rect x="915" y="700" width="190" height="100" rx="16" fill="#eee8fb" stroke="#7954c7" stroke-width="2"/>
+<text class="node-title" x="1010.0" y="747.0">LLM API</text>
+<text class="node-detail" x="1010.0" y="774.0">답변 생성</text>
 <rect x="44" y="858" width="18" height="18" rx="5" fill="#fff5d9" stroke="#c69a37" stroke-width="1.5"/>
 <text class="legend-label" x="70" y="872">사람</text>
 <rect x="249" y="858" width="18" height="18" rx="5" fill="#f3f7f4" stroke="#9db5a6" stroke-width="1.5"/>

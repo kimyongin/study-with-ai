@@ -365,3 +365,33 @@ body:has(.diagram-viewer[open]) { overflow: hidden; }
 .sidebar .brandmark {
   flex-shrink: 0;
 }
+
+.diagram-editor {
+  inset: 0;
+  width: min(96vw, 1440px);
+  height: 94dvh;
+  margin: auto;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.diagram-editor::backdrop { background: rgb(13 35 26 / .55); }
+.diagram-editor iframe { min-height: 0; width: 100%; flex: 1; border: 0; }
+.diagram-editor iframe[hidden], .diagram-editor-status[hidden] { display: none; }
+.diagram-editor-status { margin: 0; padding: 16px 20px; }
+
+.diagram-editor-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-top: 12px;
+}
+
+@media (max-width: 650px) {
+  .diagram-editor { width: 100%; height: 100dvh; border-radius: 0; }
+}
+
+@media print {
+  .diagram-editor-actions, .diagram-editor { display: none !important; }
+}

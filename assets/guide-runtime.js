@@ -112,7 +112,6 @@ function parseChapterMarkdown(source, group, conceptFigure, lessonDiagrams) {
     task: practiceItems[1]?.prompt || '',
     practiceFollowUps: practiceItems.slice(2).map(item => item.prompt),
     practicePurposes: practiceItems.map(item => item.purpose),
-    practiceNote: markdownParagraphs(practiceDetails['안내'] || '')[0] || '',
     practiceGoals: markdownBullets(practiceDetails['목표'] || ''),
     preparation: markdownBullets(practiceDetails['시작하기 전에'] || ''),
     completionChecks: markdownBullets(practiceDetails['직접 확인하기'] || ''),
@@ -289,7 +288,9 @@ function render(){
   '<nav class="footer lesson-pagination" aria-label="장 이동"><button class="step" id="prev">← 이전 장</button><button class="step" id="next" '+(current===chapters.length-1?'disabled':'')+'>다음 장 →</button></nav>';
  }
  $('#diagramViewer').close();
+ $('dialog.diagram-editor')?.close();
  $('#lessonBody').innerHTML=html;
+ setupDiagramStageControls($('#lessonBody'));
  addDiagramControls($('#lessonBody'), lessonDiagrams[chapters[current]?.anchor], lessonSvgs[chapters[current]?.anchor]);
  if (current >= 0) renderLessonDiagrams(chapters[current].anchor);
  $('#lessonTitle').textContent=current===-1?'학습 안내':chapters[current].title;window.scrollTo(0,0);const active=$('#nav a.active');if(active)active.scrollIntoView({block:'nearest'});closeMenu()
@@ -356,9 +357,10 @@ function getMermaidRenderer() {
 }
 
 function prepareSequenceForDisplay(source) {
-  // The renderer does not handle Mermaid's autonumber directive.
+  // Put sequence numbers in the message labels so they stay readable at small sizes.
   let number = 0;
   return source
+    .replace(/^[ \t]*autonumber(?:[ \t]+[^\r\n]*)?[ \t]*$/gm, '')
     .replace(/^([ \t]*)actor(?=\s)/gm, '$1participant')
     .replace(/^(\s*\w+\s*--?>>\s*\w+:\s*)(.+)$/gm,
       (_, prefix, label) => prefix+(++number)+'. '+label);
@@ -495,14 +497,120 @@ function instructionMarkdown(title, paragraphs) {
 }
 
 function practiceRequest(chapter, request, index) {
-  const isFirstRequest = index === 0;
-  const parts = [request, isFirstRequest ? chapter.practiceNote : '', chapter.mis].filter(Boolean);
+  const parts = [request, chapter.mis].filter(Boolean);
   if (index + 2 === chapter.instructionPrompt) {
     for (const {title, paragraphs} of chapter.instructionCards || []) {
       parts.push(instructionMarkdown(title, paragraphs));
     }
   }
   return parts.join('\n\n');
+}
+
+function setupDiagramStageControls(body) {
+  const controls = body.querySelector('[data-diagram-stage-controls]');
+  const diagram = body.querySelector('[data-diagram-stage-image]');
+  if (!controls || !diagram) return;
+
+  const source = diagram.getAttribute('src');
+  const buttons = controls.querySelectorAll('button[data-diagram-stage]');
+  controls.addEventListener('click', event => {
+    const button = event.target.closest('button[data-diagram-stage]');
+    if (!button) return;
+
+    const stage = button.getAttribute('aria-pressed') === 'true' ? '' : button.dataset.diagramStage;
+    for (const control of buttons) {
+      control.setAttribute('aria-pressed', String(control.dataset.diagramStage === stage));
+    }
+    diagram.src = stage ? source + '#stage-' + stage : source;
+  });
+}
+
+const drawioOrigin = 'https://embed.diagrams.net';
+
+function openDiagramEditor(button) {
+  if ($('dialog.diagram-editor[open]')) return;
+  const source = new URL(button.dataset.drawioEditor, location.href);
+  if (source.origin !== location.origin || !source.pathname.endsWith('.drawio')) return;
+
+  const dialog = document.createElement('dialog');
+  dialog.className = 'diagram-viewer diagram-editor';
+  dialog.setAttribute('aria-labelledby', 'diagramEditorTitle');
+  dialog.innerHTML = '<header class="diagram-viewer-bar"><h2 id="diagramEditorTitle">구성도 편집</h2>'+
+    '<button class="step diagram-close" type="button" autofocus>닫기</button></header>'+
+    '<p class="diagram-editor-status" role="status">편집기를 불러오는 중입니다.</p>'+
+    '<iframe title="draw.io 구성도 편집기" referrerpolicy="no-referrer" hidden></iframe>';
+  const frame = dialog.querySelector('iframe');
+  const status = dialog.querySelector('[role="status"]');
+  const session = new AbortController();
+  let loading = false;
+  let loaded = false;
+  let timer;
+
+  function showError(message) {
+    clearTimeout(timer);
+    status.textContent = message;
+    status.hidden = false;
+  }
+
+  dialog.querySelector('button').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('close', () => {
+    clearTimeout(timer);
+    session.abort();
+    dialog.remove();
+    if (button.isConnected) button.focus({preventScroll: true});
+  }, {once: true});
+
+  window.addEventListener('message', async event => {
+    if (event.origin !== drawioOrigin || event.source !== frame.contentWindow) return;
+    let data;
+    try {
+      data = typeof event.data === 'string' ? JSON.parse(event.data) : event.data;
+    } catch {
+      return;
+    }
+    if (data?.event === 'init' && !loading) {
+      loading = true;
+      try {
+        const response = await fetch(source, {signal: session.signal});
+        if (!response.ok) throw new Error('Diagram source unavailable');
+        const xml = await response.text();
+        if (session.signal.aborted) return;
+        frame.contentWindow.postMessage(JSON.stringify({
+          action: 'load', xml, title: '문의 처리 시스템 구성.drawio'
+        }), drawioOrigin);
+      } catch {
+        if (!session.signal.aborted) showError('구성도 파일을 불러오지 못했습니다. 닫고 다시 시도해 주세요.');
+      }
+    } else if (data?.event === 'load' && loading) {
+      clearTimeout(timer);
+      loaded = true;
+      frame.hidden = false;
+      status.hidden = true;
+    } else if (data?.event === 'save' && loaded && typeof data.xml === 'string') {
+      const xml = new DOMParser().parseFromString(data.xml, 'application/xml');
+      if (!['mxfile', 'mxGraphModel'].includes(xml.documentElement.localName) || xml.querySelector('parsererror')) {
+        showError('편집한 구성도 파일을 만들지 못했습니다. 다시 저장해 주세요.');
+        return;
+      }
+
+      const url = URL.createObjectURL(new Blob([data.xml], {type: 'application/xml;charset=utf-8'}));
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = source.pathname.split('/').pop().replace(/\.drawio$/, '-edited.drawio');
+      document.body.append(link);
+      link.click();
+      link.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 30000);
+      dialog.close();
+    } else if (data?.event === 'exit') {
+      dialog.close();
+    }
+  }, {signal: session.signal});
+
+  document.body.append(dialog);
+  dialog.showModal();
+  timer = setTimeout(() => showError('draw.io 편집기에 연결하지 못했습니다. 연결을 확인하거나 구성도 파일을 직접 다운로드해 주세요.'), 20000);
+  frame.src = drawioOrigin + '/?embed=1&proto=json&spin=1&noSaveBtn=1&lang=ko';
 }
 
 function addDiagramControls(body, mermaidSources = [], svgSources = []) {
@@ -640,7 +748,9 @@ async function copy(text) {
   value.select();
   return false;
 }
-$('#main').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if (b.hasAttribute('data-copy-message')) {
+$('#main').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if (b.hasAttribute('data-drawio-editor')) {
+  openDiagramEditor(b);
+} else if (b.hasAttribute('data-copy-message')) {
   copy(b.dataset.copyMessage);
 } else if(b.id==='prev')go(current-1);else if(b.id==='next'&&current<chapters.length-1)go(current+1)});
 window.addEventListener('hashchange',render);document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!desktopViewport.matches&&mobileOpen){closeMenu();$('#menu').focus()}});nav();$('#chapterSearch').addEventListener('input',searchChapters);render();

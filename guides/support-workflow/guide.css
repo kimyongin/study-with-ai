@@ -1,12 +1,118 @@
 .support-overview img {
   display: block;
   width: 100%;
-  min-width: 920px;
+  min-width: 0;
   height: auto;
-  border: 1px solid #dbe5df;
-  border-radius: 12px;
-  background: #fbfcfb;
 }
 .support-overview {
   overflow-x: auto;
+}
+
+.support-stage-strip {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: .4rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.support-stage-strip li {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: .35rem;
+  min-width: 0;
+  padding: .45rem .25rem;
+  border: 1px solid #d4e0d7;
+  border-radius: .45rem;
+  background: #fff;
+  color: #456154;
+  font-size: .83rem;
+  line-height: 1.2;
+  text-align: center;
+  word-break: keep-all;
+}
+
+.support-stage-strip li[aria-current] {
+  background: #225746;
+  border-color: #225746;
+  color: #fff;
+  font-weight: 750;
+}
+
+.support-stage-strip li span {
+  font-variant-numeric: tabular-nums;
+}
+
+.support-flow-state {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: .75rem;
+  padding: .75rem;
+  background: #e3f0e8;
+  border: 1px solid #c3dccd;
+  border-radius: .55rem;
+  font-size: .9rem;
+  line-height: 1.5;
+  word-break: keep-all;
+}
+
+.support-flow-state > span {
+  border-radius: .3rem;
+  padding: .15rem .4rem;
+  background: #225746;
+  color: #fff;
+  font-size: .73rem;
+  font-weight: 700;
+}
+
+@media (max-width: 650px) {
+  .support-stage-strip {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .support-chapter-flow {
+    padding: 12px;
+  }
+
+}
+
+.support-stage-controls li {
+  padding: 0;
+}
+
+.support-stage-controls button {
+  width: 100%;
+  min-height: 2.4rem;
+  padding: .4rem .2rem;
+  border: 0;
+  border-radius: inherit;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.support-stage-controls button:hover {
+  background: #e3f0e8;
+}
+
+.support-stage-controls button[aria-pressed="true"] {
+  background: #225746;
+  color: #fff;
+  font-weight: 750;
+}
+
+.support-stage-controls button:focus-visible {
+  outline: 2px solid #225746;
+  outline-offset: 2px;
+}
+
+.support-chapter-overview {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-block: .8rem;
 }

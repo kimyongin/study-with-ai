@@ -177,7 +177,7 @@ function parseChapter(source) {
   if (!title) errors.push('Missing chapter H1');
   const allowed = {
     개념: ['주의할 점', '참고 자료'],
-    실습하기: ['목표', '프롬프트', '시작하기 전에', '안내', '직접 확인하기', '지침 카드'],
+    실습하기: ['목표', '프롬프트', '시작하기 전에', '직접 확인하기', '지침 카드'],
     이해하기: ['목표', '프롬프트'],
   };
   if (top.sections.map(section => section.title).join('|') !== Object.keys(allowed).join('|')) {
